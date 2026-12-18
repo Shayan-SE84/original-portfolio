@@ -1,0 +1,1431 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shayan Khan — Software Engineer &amp; Full-Stack Developer</title>
+  <meta name="description" content="Personal developer portfolio of Shayan Khan — Software Engineering student at Muhammad Ali Jinnah University, full-stack web developer, and cybersecurity enthusiast.">
+  <meta property="og:title" content="Shayan Khan — Developer Portfolio">
+  <meta property="og:description" content="Explore Shayan Khan&#39;s projects, technical skills, education, and credentials.">
+  <meta property="og:type" content="website">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6aa3523115236e8b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#080F20',
+        'on-surface': '#FFFFFF',
+        'surface-secondary': '#0B1729',
+        'on-surface-secondary': '#FFFFFF',
+        'surface-card': '#101E32',
+        'on-surface-card': '#FFFFFF',
+        'surface-elevated': '#152640',
+        'on-surface-elevated': '#FFFFFF',
+        'primary': '#42B9F5',
+        'on-primary': '#080F20',
+        'secondary': '#2398D0',
+        'on-secondary': '#080F20',
+        'cyan-highlight': '#39C4F2',
+        'on-cyan-highlight': '#080F20',
+        'primary-container': '#0E2942',
+        'on-primary-container': '#81CFFF',
+        'text-secondary': '#A6B3C4',
+        'outline': '#253247',
+        'outline-subtle': '#1A273B',
+        'success': '#39C4F2',
+        'on-success': '#080F20',
+        'error': '#FF897D',
+        'on-error': '#410002',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .animate-float-slow {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-float-slow { animation: none !important; }
+      html { scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col overflow-x-hidden">
+
+    <!-- 1. GLOBAL NAVIGATION BAR -->
+    <header id="navbar" class="sticky top-0 z-50 border-b border-outline-subtle bg-surface/85 backdrop-blur-md">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-gutter-md px-gutter-md py-3 lg:px-gutter-lg">
+        <!-- Left: Logo & Brand -->
+        <a href="#home" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md">
+          <div class="flex h-9 w-9 items-center justify-center rounded-md bg-gradient-to-br from-primary to-secondary text-on-primary shadow-md shadow-primary/20">
+            <span class="font-headline text-title-md" data-design-text-token="title-md">SK</span>
+          </div>
+          <span class="font-headline text-title-md text-on-surface whitespace-nowrap" data-design-text-token="title-md">Shayan Khan</span>
+        </a>
+
+        <!-- Center: Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xs">
+          <a href="#home" data-nav-link="home" class="nav-link rounded-md px-3 py-2 font-body text-label-lg text-primary bg-primary-container transition-colors duration-state-change">Home</a>
+          <a href="#about" data-nav-link="about" class="nav-link rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">About</a>
+          <a href="#skills" data-nav-link="skills" class="nav-link rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Skills</a>
+          <a href="#experience" data-nav-link="experience" class="nav-link rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Experience</a>
+          <a href="#projects" data-nav-link="projects" class="nav-link rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Projects</a>
+          <a href="#certifications" data-nav-link="certifications" class="nav-link rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Certifications</a>
+          <a href="#education" data-nav-link="education" class="nav-link rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Education</a>
+          <a href="#contact" data-nav-link="contact" class="nav-link rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <!-- Right: Hire Me CTA & Mobile Menu Toggle -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="#contact" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm rounded-md bg-gradient-to-r from-primary to-secondary px-gutter-md py-2 text-on-primary shadow-md shadow-primary/20 transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-highlight whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">work</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Hire Me</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="inline-flex lg:hidden h-10 w-10 items-center justify-center rounded-md border border-outline bg-surface-card text-on-surface transition-colors hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" hidden class="lg:hidden border-t border-outline-subtle bg-surface-secondary px-gutter-md py-gutter-md">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-xs">
+          <a href="#home" class="mobile-nav-link rounded-md px-3 py-2.5 font-body text-label-lg text-primary bg-primary-container">Home</a>
+          <a href="#about" class="mobile-nav-link rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">About</a>
+          <a href="#skills" class="mobile-nav-link rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Skills</a>
+          <a href="#experience" class="mobile-nav-link rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Experience</a>
+          <a href="#projects" class="mobile-nav-link rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Projects</a>
+          <a href="#certifications" class="mobile-nav-link rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Certifications</a>
+          <a href="#education" class="mobile-nav-link rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Education</a>
+          <a href="#contact" class="mobile-nav-link rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Contact</a>
+          <a href="#contact" class="mt-gutter-sm inline-flex items-center justify-center gap-gutter-sm rounded-md bg-gradient-to-r from-primary to-secondary px-gutter-md py-2.5 text-on-primary font-body text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">work</span>
+            <span>Hire Me</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- 2. HOME / HERO SECTION -->
+      <section id="home" class="relative overflow-hidden py-section lg:py-section-lg">
+        <!-- Subtle ambient blue glow -->
+        <div aria-hidden="true" class="pointer-events-none absolute -top-24 left-1/4 h-96 w-96 rounded-full bg-primary/10 blur-3xl"></div>
+        <div aria-hidden="true" class="pointer-events-none absolute bottom-0 right-1/4 h-80 w-80 rounded-full bg-secondary/10 blur-3xl"></div>
+
+        <div class="relative mx-auto grid max-w-7xl grid-cols-1 items-center gap-gutter-xl px-gutter-md lg:grid-cols-12 lg:px-gutter-lg">
+          <!-- Left Column -->
+          <div class="hero-stagger flex flex-col items-start gap-gutter-lg lg:col-span-7">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-gutter-sm rounded-full border border-primary/30 bg-primary-container px-gutter-md py-1.5 text-on-primary-container">
+              <span class="h-2 w-2 rounded-full bg-cyan-highlight"></span>
+              <span class="font-body text-label-md" data-design-text-token="label-md">Software Engineering Student · Karachi</span>
+            </span>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+                Hi, I&#39;m <span class="bg-gradient-to-r from-primary via-cyan-highlight to-secondary bg-clip-text text-transparent">Shayan Khan.</span>
+              </h1>
+              <div class="flex items-center gap-gutter-sm min-h-8">
+                <span class="font-headline text-headline-md text-primary" id="typing-role" data-design-text-token="headline-md">Software Engineering Student</span>
+                <span class="inline-block h-6 w-0.5 bg-cyan-highlight animate-pulse" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <p class="font-body text-body-lg text-text-secondary max-w-prose text-pretty" data-design-text-token="body-lg">
+              Software Engineering student at Muhammad Ali Jinnah University building modern, responsive full-stack web applications with TypeScript, React, and Tailwind CSS—while exploring cybersecurity and open-source development.
+            </p>
+
+            <!-- Two CTA Buttons -->
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <!-- COMPONENT: button-primary -->
+              <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded-md bg-gradient-to-r from-primary to-secondary px-gutter-lg py-3 text-on-primary shadow-lg shadow-primary/20 transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-highlight">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Get In Touch</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#projects" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-md border border-outline bg-surface-card px-gutter-lg py-3 text-on-surface-card transition-colors duration-state-change ease-state-change hover:border-primary hover:bg-surface-elevated focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_open</span>
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">View Projects</span>
+              </a>
+            </div>
+
+            <!-- Social Icons -->
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+              <a href="https://github.com/Shayan-SE84" target="_blank" rel="noopener noreferrer" aria-label="Shayan Khan GitHub" class="inline-flex h-10 w-10 items-center justify-center rounded-md border border-outline bg-surface-card text-text-secondary transition-colors hover:border-primary hover:text-primary">
+                <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path></svg>
+              </a>
+              <a href="https://linkedin.com/in/shayan-khan-684b063b5" target="_blank" rel="noopener noreferrer" aria-label="Shayan Khan LinkedIn" class="inline-flex h-10 w-10 items-center justify-center rounded-md border border-outline bg-surface-card text-text-secondary transition-colors hover:border-primary hover:text-primary">
+                <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+              </a>
+              <a href="mailto:shayankhan.1946a@gmail.com" aria-label="Email Shayan Khan" class="inline-flex h-10 w-10 items-center justify-center rounded-md border border-outline bg-surface-card text-text-secondary transition-colors hover:border-primary hover:text-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+              </a>
+              <a href="https://wa.me/923282305784" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Shayan Khan" class="inline-flex h-10 w-10 items-center justify-center rounded-md border border-outline bg-surface-card text-text-secondary transition-colors hover:border-primary hover:text-primary">
+                <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m5.81 14.12c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1.01-.33-1.74-.64-3.06-1.32-5.06-4.42-5.21-4.62-.15-.2-1.24-1.65-1.24-3.15s.79-2.24 1.07-2.55c.28-.3.61-.38.81-.38.2 0 .41 0 .59.01.19.01.44-.07.69.53.25.61.86 2.11.94 2.26.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.46.53-.15.15-.31.32-.13.63.18.3.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.49 1.53.3.15.48.13.66-.08.18-.2.76-.88.96-1.19.2-.3.41-.25.69-.15.28.1 1.78.84 2.09.99.3.15.51.23.58.36.08.13.08.74-.17 1.44z"></path></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Authentic Profile Avatar in Geometric Frame -->
+          <div class="hero-portrait flex justify-center lg:col-span-5">
+            <div class="relative flex items-center justify-center p-gutter-lg animate-float-slow">
+              <!-- Outer geometric blue frame -->
+              <div aria-hidden="true" class="absolute inset-0 rounded-xl border border-primary/30 bg-gradient-to-br from-primary/10 via-transparent to-secondary/10 rotate-3"></div>
+              <div aria-hidden="true" class="absolute inset-2 rounded-xl border border-cyan-highlight/20 -rotate-2"></div>
+              <!-- Portrait container -->
+              <div class="relative h-64 w-64 sm:h-80 sm:w-80 overflow-hidden rounded-xl border-2 border-primary/50 bg-surface-card shadow-2xl shadow-primary/20">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwx844fMGC3GuhRQjFhnrSolIpWytbruRgfidrUoZHyfsqzHhSxoJkYaqPY_UEhu31lRWBiIYGZ4x2RS0iDY8ZxUzTIDNlVbryvRgx3dP5hEgkL7cYsC47WZevNPsmZTU6gAAhhsznrndUNWFM4NHGuMs0gZupprNt6aUNCcPLgRSjY44-pAfkfdVPOq9E4oNoqeZ7Sl2y2GSXub98o0Do8tbDTxe_NFeh6kCXqh22PsScMaFz870U" alt="Shayan Khan GitHub Profile Avatar" class="h-full w-full object-cover" data-stitch-original-src="77dddf1078e15acb===../../images/shayan_avatar.jpg">
+              </div>
+              <!-- Floating verified GitHub badge -->
+              <div class="absolute -bottom-3 right-4 flex items-center gap-gutter-xs rounded-full border border-outline bg-surface-card px-gutter-md py-1.5 shadow-lg">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">verified</span>
+                <span id="hero-repo-badge" class="font-body text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">8 Public Repos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. ABOUT ME SECTION -->
+      <section id="about" class="bg-surface-secondary py-section border-y border-outline-subtle">
+        <div class="mx-auto max-w-7xl px-gutter-md lg:px-gutter-lg">
+          <div class="mb-gutter-xl flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Introduction</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">About Me</h2>
+          </div>
+
+          <div class="grid grid-cols-1 gap-gutter-lg lg:grid-cols-12 items-stretch">
+            <!-- Main About Card -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="reveal-card flex flex-col justify-between gap-gutter-lg rounded-lg border border-outline bg-surface-card p-gutter-lg lg:p-gutter-xl lg:col-span-7">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full border border-primary/30 bg-primary-container px-gutter-md py-1 text-on-primary-container">
+                    <span class="material-symbols-outlined text-label-lg" aria-hidden="true">location_on</span>
+                    <span class="font-body text-label-md" data-design-text-token="label-md">Karachi, Pakistan</span>
+                  </span>
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full border border-outline bg-surface-secondary px-gutter-md py-1 text-text-secondary">
+                    <span class="material-symbols-outlined text-label-lg text-primary" aria-hidden="true">school</span>
+                    <span class="font-body text-label-md" data-design-text-token="label-md">MAJU · Software Engineering</span>
+                  </span>
+                </div>
+
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">
+                  Building practical web applications with a security-first mindset.
+                </h3>
+
+                <p class="font-body text-body-md text-text-secondary text-pretty" data-design-text-token="body-md">
+                  I am <strong class="text-on-surface font-semibold">Shayan Khan</strong>, an aspiring Software Engineer currently pursuing my degree in Software Engineering at Muhammad Ali Jinnah University (MAJU) in Karachi. My foundation in web technologies began at Aptech, where I learned HTML, CSS, JavaScript, Bootstrap, and MySQL alongside office automation tools.
+                </p>
+                <p class="font-body text-body-md text-text-secondary text-pretty" data-design-text-token="body-md">
+                  Beyond university coursework, I build full-stack TypeScript and React projects—ranging from restaurant ordering interfaces to AI-powered chatbots—and completed a beginner-friendly Cybersecurity &amp; Ethical Hacking course at NED Academy. My goal is to engineer clean, reliable software and contribute to impactful open-source and production web products.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-md pt-gutter-md border-t border-outline-subtle">
+                <div>
+                  <p class="font-headline text-headline-md text-primary tabular-nums" id="about-repo-count" data-design-text-token="headline-md">8</p>
+                  <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Public Repositories</p>
+                </div>
+                <div>
+                  <p class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">2</p>
+                  <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Live Vercel Demos</p>
+                </div>
+                <div>
+                  <p class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">MAJU</p>
+                  <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Karachi Campus</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Right-Side Cards -->
+            <div class="flex flex-col gap-gutter-md lg:col-span-5">
+              <article class="reveal-card rounded-lg border border-outline bg-surface-card p-gutter-lg transition-colors hover:border-primary/50">
+                <div class="flex items-center gap-gutter-sm mb-gutter-sm">
+                  <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">layers</span>
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Core Expertise</h3>
+                </div>
+                <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+                  Full-stack TypeScript &amp; React web apps, responsive Tailwind CSS interfaces, Express.js backends, and Gemini API integrations.
+                </p>
+              </article>
+
+              <article class="reveal-card rounded-lg border border-outline bg-surface-card p-gutter-lg transition-colors hover:border-primary/50">
+                <div class="flex items-center gap-gutter-sm mb-gutter-sm">
+                  <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">code</span>
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Programming Languages</h3>
+                </div>
+                <div class="flex flex-wrap gap-gutter-xs mt-gutter-sm">
+                  <span class="rounded-full border border-primary/30 bg-primary-container px-3 py-1 font-body text-label-md text-on-primary-container">TypeScript</span>
+                  <span class="rounded-full border border-primary/30 bg-primary-container px-3 py-1 font-body text-label-md text-on-primary-container">JavaScript</span>
+                  <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">HTML5</span>
+                  <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">CSS3</span>
+                  <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">SQL (MySQL)</span>
+                </div>
+              </article>
+
+              <article class="reveal-card rounded-lg border border-outline bg-surface-card p-gutter-lg transition-colors hover:border-primary/50">
+                <div class="flex items-center gap-gutter-sm mb-gutter-sm">
+                  <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">shield</span>
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Professional Interests</h3>
+                </div>
+                <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+                  Modern Frontend Architecture, AI-assisted Web Apps, Open-Source Collaboration, and Cybersecurity &amp; Ethical Hacking.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. SKILLS & EXPERTISE SECTION -->
+      <section id="skills" class="py-section">
+        <div class="mx-auto max-w-7xl px-gutter-md lg:px-gutter-lg">
+          <div class="mb-gutter-xl flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Technical Stack</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Skills &amp; Expertise</h2>
+            <p class="font-body text-body-md text-text-secondary max-w-prose" data-design-text-token="body-md">
+              Technologies verified across my GitHub repositories, README documentation, and academic training—never inflated with arbitrary percentages.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 gap-gutter-lg lg:grid-cols-12 items-stretch">
+            <!-- Left Card: Interactive Drag-to-Rotate Skill Cloud -->
+            <div class="reveal-card flex flex-col justify-between rounded-lg border border-outline bg-surface-card p-gutter-lg lg:col-span-5">
+              <div class="flex items-center justify-between gap-gutter-sm mb-gutter-md">
+                <div>
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Interactive Skill Cloud</h3>
+                  <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Drag to rotate the technology sphere</p>
+                </div>
+                <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">3d_rotation</span>
+              </div>
+
+              <div id="skill-cloud-stage" class="relative mx-auto flex h-80 w-full cursor-grab items-center justify-center overflow-hidden rounded-md border border-outline-subtle bg-surface-secondary select-none active:cursor-grabbing" aria-label="Interactive 3D skill cloud">
+                <div aria-hidden="true" class="pointer-events-none absolute h-48 w-48 rounded-full bg-primary/10 blur-2xl"></div>
+                <div id="skill-cloud-items" class="relative h-full w-full"></div>
+              </div>
+            </div>
+
+            <!-- Right Card: Skills & Where They Have Been Used -->
+            <div class="reveal-card flex flex-col gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg lg:col-span-7">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div>
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Skills &amp; Repository Usage</h3>
+                  <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Bar width reflects verified repository count</p>
+                </div>
+                <div class="flex flex-wrap gap-gutter-xs" id="skill-category-filters">
+                  <button type="button" data-skill-cat="all" class="skill-cat-btn rounded-full bg-primary px-3 py-1 font-body text-label-md text-on-primary">All</button>
+                  <button type="button" data-skill-cat="Frontend" class="skill-cat-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary">Frontend</button>
+                  <button type="button" data-skill-cat="Backend" class="skill-cat-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary">Backend &amp; DB</button>
+                  <button type="button" data-skill-cat="Tools" class="skill-cat-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary">Tools &amp; Security</button>
+                </div>
+              </div>
+
+              <div id="skill-bars-list" class="flex flex-col gap-gutter-md pt-gutter-xs">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. PROFESSIONAL EXPERIENCE SECTION -->
+      <section id="experience" class="bg-surface-secondary py-section border-y border-outline-subtle">
+        <div class="mx-auto max-w-7xl px-gutter-md lg:px-gutter-lg">
+          <div class="mb-gutter-xl flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Journey &amp; Practice</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Experience &amp; Engineering Practice</h2>
+            <p class="font-body text-body-md text-text-secondary max-w-prose" data-design-text-token="body-md">
+              Authentic hands-on project engineering, academic software development, and open-source learning milestones—with zero fabricated employment history.
+            </p>
+          </div>
+
+          <!-- Vertical Timeline -->
+          <div class="relative ml-3 border-l-2 border-outline pl-gutter-lg lg:pl-gutter-xl flex flex-col gap-gutter-xl">
+            <!-- Timeline Item 1 -->
+            <article class="reveal-card relative rounded-lg border border-outline bg-surface-card p-gutter-lg">
+              <span aria-hidden="true" class="absolute -left-9 top-6 flex h-5 w-5 items-center justify-center rounded-full border-2 border-primary bg-surface">
+                <span class="h-2 w-2 rounded-full bg-cyan-highlight"></span>
+              </span>
+              <div class="flex flex-wrap items-start justify-between gap-gutter-sm mb-gutter-sm">
+                <div>
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Full-Stack Web Project Builder</h3>
+                  <p class="font-body text-body-sm text-primary" data-design-text-token="body-sm">Independent &amp; Open-Source Projects (GitHub)</p>
+                </div>
+                <span class="rounded-full border border-primary/30 bg-primary-container px-3 py-1 font-body text-label-md text-on-primary-container tabular-nums">2026 – Present</span>
+              </div>
+              <p class="font-body text-body-sm text-text-secondary mb-gutter-md" data-design-text-token="body-sm">Karachi, Pakistan · Project-Based</p>
+              <ul class="list-disc pl-5 flex flex-col gap-gutter-xs font-body text-body-md text-text-secondary mb-gutter-md">
+                <li>Built and deployed <strong class="text-on-surface">Zaiqa-Flame-Web</strong> and <strong class="text-on-surface">Story_1</strong> to Vercel using TypeScript, React, Vite, and Tailwind CSS.</li>
+                <li>Integrated Express.js backends and Google Gemini API (`@google/genai`) across interactive web apps including an AI chatbot with PrismJS syntax highlighting.</li>
+                <li>Maintained 8 public repositories covering frontend UI, full-stack web apps, and cybersecurity exploration.</li>
+              </ul>
+              <div class="flex flex-wrap gap-gutter-xs">
+                <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">TypeScript</span>
+                <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">React</span>
+                <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">Tailwind CSS</span>
+                <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">Express.js</span>
+                <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">Gemini API</span>
+              </div>
+            </article>
+
+            <!-- Timeline Item 2 -->
+            <article class="reveal-card relative rounded-lg border border-outline bg-surface-card p-gutter-lg">
+              <span aria-hidden="true" class="absolute -left-9 top-6 flex h-5 w-5 items-center justify-center rounded-full border-2 border-secondary bg-surface">
+                <span class="h-2 w-2 rounded-full bg-secondary"></span>
+              </span>
+              <div class="flex flex-wrap items-start justify-between gap-gutter-sm mb-gutter-sm">
+                <div>
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Cybersecurity &amp; Ethical Hacking Trainee</h3>
+                  <p class="font-body text-body-sm text-primary" data-design-text-token="body-sm">NED Academy</p>
+                </div>
+                <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">Completed Course</span>
+              </div>
+              <p class="font-body text-body-sm text-text-secondary mb-gutter-md" data-design-text-token="body-sm">Karachi, Pakistan · Technical Training</p>
+              <ul class="list-disc pl-5 flex flex-col gap-gutter-xs font-body text-body-md text-text-secondary mb-gutter-md">
+                <li>Completed foundational training in ethical hacking concepts, threat awareness, and defensive security practices.</li>
+                <li>Explored input monitoring mechanics in the <strong class="text-on-surface">Key-logger</strong> educational repository to understand endpoint security risks.</li>
+              </ul>
+              <div class="flex flex-wrap gap-gutter-xs">
+                <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">Cybersecurity</span>
+                <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">Ethical Hacking</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. FEATURED PROJECTS SECTION -->
+      <section id="projects" class="py-section">
+        <div class="mx-auto max-w-7xl px-gutter-md lg:px-gutter-lg">
+          <div class="mb-gutter-lg flex flex-wrap items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">GitHub Portfolio</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Featured Projects</h2>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm">
+              <span id="github-sync-status" class="inline-flex items-center gap-gutter-xs rounded-full border border-outline bg-surface-card px-3 py-1.5 font-body text-label-md text-text-secondary">
+                <span class="h-2 w-2 rounded-full bg-cyan-highlight"></span>
+                <span>Synced with GitHub</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Tabs, Search, Category & Tech Filters -->
+          <div class="mb-gutter-xl flex flex-col gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-md lg:p-gutter-lg">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+              <!-- Featured / All Tabs -->
+              <div class="inline-flex rounded-md border border-outline bg-surface-secondary p-1" role="tablist" aria-label="Project view">
+                <button type="button" role="tab" aria-selected="true" data-project-tab="featured" class="project-tab-btn rounded-sm bg-primary px-gutter-md py-1.5 font-body text-label-lg text-on-primary transition-colors">Featured</button>
+                <button type="button" role="tab" aria-selected="false" data-project-tab="all" class="project-tab-btn rounded-sm px-gutter-md py-1.5 font-body text-label-lg text-text-secondary hover:text-on-surface transition-colors">All Repositories</button>
+                <button type="button" role="tab" aria-selected="false" data-project-tab="favorites" class="project-tab-btn rounded-sm px-gutter-md py-1.5 font-body text-label-lg text-text-secondary hover:text-on-surface transition-colors">Saved</button>
+              </div>
+
+              <!-- Search Input -->
+              <div class="relative w-full sm:w-72">
+                <span class="material-symbols-outlined pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-title-md text-text-secondary" aria-hidden="true">search</span>
+                <input id="project-search" type="search" placeholder="Search repositories..." aria-label="Search repositories" class="w-full rounded-md border border-outline bg-surface-secondary pl-10 pr-gutter-md py-2 font-body text-body-md text-on-surface placeholder:text-text-secondary/60 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary">
+              </div>
+            </div>
+
+            <!-- Category & Tech Filters -->
+            <div class="flex flex-wrap items-center gap-gutter-sm border-t border-outline-subtle pt-gutter-md">
+              <span class="font-body text-label-md text-text-secondary mr-1">Filter:</span>
+              <button type="button" data-project-filter="all" class="project-filter-btn rounded-full bg-primary-container border border-primary/40 px-3 py-1 font-body text-label-md text-on-primary-container">All</button>
+              <button type="button" data-project-filter="TypeScript" class="project-filter-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary">TypeScript</button>
+              <button type="button" data-project-filter="AI &amp; Full-Stack" class="project-filter-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary">AI &amp; Full-Stack</button>
+              <button type="button" data-project-filter="HTML" class="project-filter-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary">HTML &amp; Portfolio</button>
+              <button type="button" data-project-filter="Cybersecurity" class="project-filter-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary">Cybersecurity</button>
+            </div>
+          </div>
+
+          <!-- Projects Grid -->
+          <div id="projects-grid" class="grid grid-cols-1 gap-gutter-lg md:grid-cols-2 lg:grid-cols-3 items-stretch">
+            <!-- Populated by JS -->
+          </div>
+
+          <div id="projects-empty" hidden class="rounded-lg border border-outline bg-surface-card p-gutter-xl text-center">
+            <span class="material-symbols-outlined text-headline-lg text-primary mb-gutter-sm" aria-hidden="true">search_off</span>
+            <h3 class="font-headline text-title-lg text-on-surface mb-gutter-xs">No matching repositories</h3>
+            <p class="font-body text-body-md text-text-secondary mb-gutter-md">Try clearing your search query or switching back to All Repositories.</p>
+            <button id="reset-project-filters" type="button" class="rounded-md bg-primary px-gutter-md py-2 font-body text-label-lg text-on-primary">Reset Filters</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. CERTIFICATIONS & CREDENTIALS SECTION -->
+      <section id="certifications" class="bg-surface-secondary py-section border-y border-outline-subtle">
+        <div class="mx-auto max-w-7xl px-gutter-md lg:px-gutter-lg">
+          <div class="mb-gutter-xl flex flex-wrap items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Verified Learning</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Certifications &amp; Credentials</h2>
+            </div>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <button type="button" data-cert-filter="all" class="cert-filter-btn rounded-full bg-primary px-3 py-1.5 font-body text-label-md text-on-primary">All (2)</button>
+              <button type="button" data-cert-filter="Cybersecurity" class="cert-filter-btn rounded-full border border-outline bg-surface-card px-3 py-1.5 font-body text-label-md text-text-secondary hover:border-primary">Cybersecurity</button>
+              <button type="button" data-cert-filter="Web &amp; Office" class="cert-filter-btn rounded-full border border-outline bg-surface-card px-3 py-1.5 font-body text-label-md text-text-secondary hover:border-primary">Web &amp; Office</button>
+            </div>
+          </div>
+
+          <!-- Overview Stats -->
+          <div class="mb-gutter-xl grid grid-cols-1 gap-gutter-md sm:grid-cols-3">
+            <div class="rounded-lg border border-outline bg-surface-card p-gutter-lg">
+              <p class="font-body text-body-sm text-text-secondary">Verified Courses</p>
+              <p class="font-headline text-headline-lg text-primary tabular-nums mt-1">2</p>
+            </div>
+            <div class="rounded-lg border border-outline bg-surface-card p-gutter-lg">
+              <p class="font-body text-body-sm text-text-secondary">Focus Areas</p>
+              <p class="font-headline text-headline-md text-on-surface mt-1">Cybersecurity &amp; Web</p>
+            </div>
+            <div class="rounded-lg border border-outline bg-surface-card p-gutter-lg">
+              <p class="font-body text-body-sm text-text-secondary">Issuing Institutions</p>
+              <p class="font-headline text-headline-md text-on-surface mt-1">NED Academy · Aptech</p>
+            </div>
+          </div>
+
+          <!-- Credential Cards -->
+          <div id="certs-grid" class="grid grid-cols-1 gap-gutter-lg md:grid-cols-2 items-stretch">
+            <article data-cert-cat="Cybersecurity" class="cert-card reveal-card flex flex-col justify-between gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <span class="rounded-full border border-primary/30 bg-primary-container px-3 py-1 font-body text-label-md text-on-primary-container">Cybersecurity</span>
+                  <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">security</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Beginner-Friendly Cybersecurity &amp; Ethical Hacking</h3>
+                <p class="font-body text-body-md text-primary" data-design-text-token="body-md">NED Academy</p>
+                <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+                  Completed foundational cybersecurity and ethical hacking coursework covering security fundamentals and defensive awareness.
+                </p>
+              </div>
+              <div class="flex items-center justify-between border-t border-outline-subtle pt-gutter-md font-body text-body-sm text-text-secondary">
+                <span>Status: Completed</span>
+                <span>Credential ID: On Request</span>
+              </div>
+            </article>
+
+            <article data-cert-cat="Web &amp; Office" class="cert-card reveal-card flex flex-col justify-between gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <span class="rounded-full border border-primary/30 bg-primary-container px-3 py-1 font-body text-label-md text-on-primary-container">Web &amp; Office</span>
+                  <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">workspace_premium</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Web Development &amp; Office Automation</h3>
+                <p class="font-body text-body-md text-primary" data-design-text-token="body-md">Aptech</p>
+                <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+                  Hands-on training in HTML, CSS, JavaScript, Bootstrap, MySQL, and Office Automation (Word, PowerPoint, Excel).
+                </p>
+              </div>
+              <div class="flex items-center justify-between border-t border-outline-subtle pt-gutter-md font-body text-body-sm text-text-secondary">
+                <span>Status: Completed</span>
+                <span>Credential ID: On Request</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. EDUCATION SECTION -->
+      <section id="education" class="py-section">
+        <div class="mx-auto max-w-7xl px-gutter-md lg:px-gutter-lg">
+          <div class="mb-gutter-xl flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Academic Background</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Education</h2>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <article class="reveal-card flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg">
+              <div class="flex items-start gap-gutter-md">
+                <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-md border border-primary/30 bg-primary-container text-primary">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">school</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Bachelor of Science in Software Engineering</h3>
+                  <p class="font-body text-body-md text-primary" data-design-text-token="body-md">Muhammad Ali Jinnah University (MAJU)</p>
+                  <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Karachi, Pakistan · Focus on Software Engineering, Web Development &amp; Programming</p>
+                </div>
+              </div>
+              <span class="self-start sm:self-center rounded-full border border-primary/30 bg-primary-container px-gutter-md py-1 font-body text-label-md text-on-primary-container whitespace-nowrap">In Progress</span>
+            </article>
+
+            <article class="reveal-card flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg">
+              <div class="flex items-start gap-gutter-md">
+                <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-md border border-outline bg-surface-secondary text-primary">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">terminal</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Web Development &amp; Office Automation</h3>
+                  <p class="font-body text-body-md text-primary" data-design-text-token="body-md">Aptech</p>
+                  <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">HTML, CSS, JavaScript, Bootstrap, MySQL, Word, PowerPoint, Excel</p>
+                </div>
+              </div>
+              <span class="self-start sm:self-center rounded-full border border-outline bg-surface-secondary px-gutter-md py-1 font-body text-label-md text-text-secondary whitespace-nowrap">Completed</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. CONTACT SECTION -->
+      <section id="contact" class="bg-surface-secondary py-section border-t border-outline-subtle">
+        <div class="mx-auto max-w-7xl px-gutter-md lg:px-gutter-lg">
+          <div class="mb-gutter-xl flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Get In Touch</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Contact</h2>
+          </div>
+
+          <div class="grid grid-cols-1 gap-gutter-lg lg:grid-cols-12 items-start">
+            <!-- Left Column: Direct Contact Info -->
+            <div class="flex flex-col gap-gutter-md lg:col-span-5">
+              <a href="mailto:shayankhan.1946a@gmail.com" class="reveal-card flex items-center gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg transition-colors hover:border-primary">
+                <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-primary-container text-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+                </div>
+                <div class="min-w-0">
+                  <p class="font-body text-label-md text-text-secondary">Email</p>
+                  <p class="font-body text-title-md text-on-surface truncate">shayankhan.1946a@gmail.com</p>
+                </div>
+              </a>
+
+              <a href="https://wa.me/923282305784" target="_blank" rel="noopener noreferrer" class="reveal-card flex items-center gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg transition-colors hover:border-primary">
+                <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-primary-container text-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                </div>
+                <div>
+                  <p class="font-body text-label-md text-text-secondary">WhatsApp</p>
+                  <p class="font-body text-title-md text-on-surface tabular-nums">03282305784 (+92 328 2305784)</p>
+                </div>
+              </a>
+
+              <a href="https://linkedin.com/in/shayan-khan-684b063b5" target="_blank" rel="noopener noreferrer" class="reveal-card flex items-center gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg transition-colors hover:border-primary">
+                <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-primary-container text-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+                </div>
+                <div class="min-w-0">
+                  <p class="font-body text-label-md text-text-secondary">LinkedIn</p>
+                  <p class="font-body text-title-md text-on-surface truncate">linkedin.com/in/shayan-khan-684b063b5</p>
+                </div>
+              </a>
+
+              <a href="https://github.com/Shayan-SE84" target="_blank" rel="noopener noreferrer" class="reveal-card flex items-center gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg transition-colors hover:border-primary">
+                <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-primary-container text-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">code</span>
+                </div>
+                <div class="min-w-0">
+                  <p class="font-body text-label-md text-text-secondary">GitHub</p>
+                  <p class="font-body text-title-md text-on-surface truncate">github.com/Shayan-SE84</p>
+                </div>
+              </a>
+            </div>
+
+            <!-- Right Column: Ready to Start a Project + Contact Form -->
+            <div class="reveal-card flex flex-col gap-gutter-lg rounded-lg border border-outline bg-surface-card p-gutter-lg lg:p-gutter-xl lg:col-span-7">
+              <div class="flex flex-col gap-gutter-sm border-b border-outline-subtle pb-gutter-lg">
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Ready to Start a Project?</h3>
+                <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+                  Reach out directly via Email, WhatsApp, or LinkedIn, or compose a structured message below to open in your email client.
+                </p>
+                <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+                  <a href="mailto:shayankhan.1946a@gmail.com" class="inline-flex items-center gap-gutter-xs rounded-md bg-gradient-to-r from-primary to-secondary px-gutter-md py-2 font-body text-label-lg text-on-primary">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+                    <span>Send Email</span>
+                  </a>
+                  <a href="https://wa.me/923282305784" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs rounded-md border border-outline bg-surface-secondary px-gutter-md py-2 font-body text-label-lg text-on-surface hover:border-primary">
+                    <span>WhatsApp</span>
+                  </a>
+                  <a href="https://linkedin.com/in/shayan-khan-684b063b5" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs rounded-md border border-outline bg-surface-secondary px-gutter-md py-2 font-body text-label-lg text-on-surface hover:border-primary">
+                    <span>LinkedIn</span>
+                  </a>
+                </div>
+              </div>
+
+              <form id="contact-form" class="flex flex-col gap-gutter-md" novalidate>
+                <div class="grid grid-cols-1 gap-gutter-md sm:grid-cols-2">
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-body text-label-md text-on-surface">Name</span>
+                    <input id="cf-name" type="text" required placeholder="Your full name" class="w-full rounded-md border border-outline bg-surface-secondary px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-text-secondary/60 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary">
+                  </label>
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-body text-label-md text-on-surface">Email</span>
+                    <input id="cf-email" type="email" required placeholder="you@example.com" class="w-full rounded-md border border-outline bg-surface-secondary px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-text-secondary/60 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary">
+                  </label>
+                </div>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-md text-on-surface">Subject</span>
+                  <input id="cf-subject" type="text" required placeholder="Project inquiry or collaboration" class="w-full rounded-md border border-outline bg-surface-secondary px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-text-secondary/60 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-md text-on-surface">Message</span>
+                  <textarea id="cf-message" rows="4" required placeholder="Tell me about your project or idea..." class="w-full rounded-md border border-outline bg-surface-secondary px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-text-secondary/60 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"></textarea>
+                </label>
+
+                <div id="cf-feedback" hidden role="status" class="rounded-md border px-gutter-md py-3 font-body text-body-sm"></div>
+
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span class="font-body text-body-sm text-text-secondary">Drafts auto-save locally in your browser.</span>
+                  <button type="submit" class="inline-flex items-center justify-center gap-gutter-sm rounded-md bg-gradient-to-r from-primary to-secondary px-gutter-lg py-2.5 font-body text-label-lg text-on-primary shadow-md shadow-primary/20 transition-transform hover:-translate-y-0.5 hover:brightness-110">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                    <span>Compose Email</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 10. FOOTER -->
+    <footer class="border-t border-outline-subtle bg-surface py-gutter-xl">
+      <div class="mx-auto flex max-w-7xl flex-col gap-gutter-lg px-gutter-md lg:px-gutter-lg">
+        <div class="flex flex-col justify-between gap-gutter-lg md:flex-row md:items-center">
+          <div class="flex flex-col gap-gutter-xs max-w-md">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="flex h-8 w-8 items-center justify-center rounded-md bg-gradient-to-br from-primary to-secondary text-on-primary font-headline text-label-lg">SK</div>
+              <span class="font-headline text-title-lg text-on-surface">Shayan Khan</span>
+            </div>
+            <p class="font-body text-body-sm text-text-secondary">
+              Software Engineering student at MAJU building full-stack web applications and exploring cybersecurity.
+            </p>
+          </div>
+
+          <nav aria-label="Footer Navigation" class="flex flex-wrap gap-gutter-md font-body text-label-md text-text-secondary">
+            <a href="#home" class="hover:text-primary">Home</a>
+            <a href="#about" class="hover:text-primary">About</a>
+            <a href="#skills" class="hover:text-primary">Skills</a>
+            <a href="#projects" class="hover:text-primary">Projects</a>
+            <a href="#education" class="hover:text-primary">Education</a>
+            <a href="#contact" class="hover:text-primary">Contact</a>
+          </nav>
+
+          <button id="back-to-top" type="button" aria-label="Back to top" class="inline-flex self-start md:self-auto items-center gap-gutter-xs rounded-md border border-outline bg-surface-card px-3 py-2 font-body text-label-md text-on-surface hover:border-primary hover:text-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_upward</span>
+            <span>Back to Top</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col items-start justify-between gap-gutter-sm border-t border-outline-subtle pt-gutter-md sm:flex-row sm:items-center font-body text-body-sm text-text-secondary">
+          <p>© <span id="copyright-year">2026</span> Shayan Khan. All rights reserved.</p>
+          <a href="mailto:shayankhan.1946a@gmail.com" class="hover:text-primary">shayankhan.1946a@gmail.com</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div id="project-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center bg-surface/80 p-gutter-md backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-lg border border-outline bg-surface-card p-gutter-lg lg:p-gutter-xl shadow-2xl">
+      <div class="flex items-start justify-between gap-gutter-md border-b border-outline-subtle pb-gutter-md mb-gutter-md">
+        <div>
+          <span id="modal-category" class="font-body text-label-md text-primary"></span>
+          <h3 id="modal-title" class="font-headline text-headline-md text-on-surface mt-1"></h3>
+        </div>
+        <button id="modal-close" type="button" aria-label="Close project details" class="inline-flex h-9 w-9 items-center justify-center rounded-md border border-outline bg-surface-secondary text-text-secondary hover:border-primary hover:text-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="modal-body" class="flex flex-col gap-gutter-md font-body text-body-md text-text-secondary"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Safe localStorage wrapper
+      function safeGet(key, fallback) {
+        try {
+          const val = window.localStorage.getItem(key);
+          return val ? JSON.parse(val) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+      function safeSet(key, val) {
+        try {
+          window.localStorage.setItem(key, JSON.stringify(val));
+        } catch (e) {}
+      }
+
+      // Dynamic copyright year
+      const yearEl = document.getElementById('copyright-year');
+      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+      // Mobile menu toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileIcon = document.getElementById('mobile-menu-icon');
+      if (mobileBtn && mobileMenu && mobileIcon) {
+        mobileBtn.addEventListener('click', function () {
+          const isHidden = mobileMenu.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenu.removeAttribute('hidden');
+            mobileBtn.setAttribute('aria-expanded', 'true');
+            mobileIcon.textContent = 'close';
+          } else {
+            mobileMenu.setAttribute('hidden', '');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+            mobileIcon.textContent = 'menu';
+          }
+        });
+        mobileMenu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.setAttribute('hidden', '');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+            mobileIcon.textContent = 'menu';
+          });
+        });
+      }
+
+      // Back to top
+      const backToTop = document.getElementById('back-to-top');
+      if (backToTop) {
+        backToTop.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      // Typing animation
+      const roles = [
+        'Software Engineering Student',
+        'Full-Stack Web Developer',
+        'TypeScript & React Builder',
+        'Cybersecurity Enthusiast'
+      ];
+      const typingEl = document.getElementById('typing-role');
+      let roleIdx = 0;
+      let charIdx = roles[0].length;
+      let deleting = false;
+      const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (typingEl && !prefersReduced) {
+        setInterval(function () {
+          const current = roles[roleIdx];
+          if (!deleting) {
+            if (charIdx < current.length) {
+              charIdx++;
+              typingEl.textContent = current.slice(0, charIdx);
+            } else {
+              deleting = true;
+            }
+          } else {
+            if (charIdx > 0) {
+              charIdx--;
+              typingEl.textContent = current.slice(0, charIdx);
+            } else {
+              deleting = false;
+              roleIdx = (roleIdx + 1) % roles.length;
+            }
+          }
+        }, 95);
+      }
+
+      // Interactive 3D Skill Cloud
+      const cloudSkills = [
+        'TypeScript', 'React', 'JavaScript', 'Tailwind CSS', 'HTML5', 'CSS3',
+        'Express.js', 'Node.js', 'MySQL', 'Vite', 'Bootstrap', 'Git',
+        'GitHub', 'VS Code', 'Gemini API', 'Cybersecurity'
+      ];
+      const cloudContainer = document.getElementById('skill-cloud-items');
+      const cloudStage = document.getElementById('skill-cloud-stage');
+      if (cloudContainer && cloudStage) {
+        const radius = 115;
+        let angleX = 0.004;
+        let angleY = 0.006;
+        let dragging = false;
+        let lastX = 0;
+        let lastY = 0;
+
+        const points = cloudSkills.map(function (label, i) {
+          const phi = Math.acos(-1 + (2 * i + 1) / cloudSkills.length);
+          const theta = Math.sqrt(cloudSkills.length * Math.PI) * phi;
+          const el = document.createElement('span');
+          el.textContent = label;
+          el.className = 'absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full border border-primary/40 bg-surface-card px-3 py-1 font-body text-label-md text-on-surface whitespace-nowrap pointer-events-none shadow-sm';
+          cloudContainer.appendChild(el);
+          return {
+            x: radius * Math.cos(theta) * Math.sin(phi),
+            y: radius * Math.sin(theta) * Math.sin(phi),
+            z: radius * Math.cos(phi),
+            el: el
+          };
+        });
+
+        function renderCloud() {
+          const cosX = Math.cos(angleX);
+          const sinX = Math.sin(angleX);
+          const cosY = Math.cos(angleY);
+          const sinY = Math.sin(angleY);
+
+          points.forEach(function (p) {
+            const y1 = p.y * cosX - p.z * sinX;
+            const z1 = p.z * cosX + p.y * sinX;
+            const x1 = p.x * cosY - z1 * sinY;
+            const z2 = z1 * cosY + p.x * sinY;
+            p.x = x1;
+            p.y = y1;
+            p.z = z2;
+
+            const scale = (z2 + radius * 2) / (radius * 2.4);
+            const opacity = Math.max(0.95, Math.min(1, (z2 + radius) / (radius * 1.6)));
+            p.el.style.transform = 'translate3d(' + p.x.toFixed(1) + 'px, ' + p.y.toFixed(1) + 'px, 0) scale(' + scale.toFixed(2) + ')';
+            p.el.style.opacity = opacity.toFixed(2);
+            p.el.style.zIndex = String(Math.round(z2 + radius));
+            if (z2 > 30) {
+              p.el.classList.add('text-primary', 'border-primary/70');
+            } else {
+              p.el.classList.remove('text-primary', 'border-primary/70');
+            }
+          });
+        }
+
+        renderCloud();
+        if (!prefersReduced) {
+          setInterval(function () {
+            if (!dragging) renderCloud();
+          }, 32);
+        }
+
+        cloudStage.addEventListener('pointerdown', function (e) {
+          dragging = true;
+          lastX = e.clientX;
+          lastY = e.clientY;
+        });
+        window.addEventListener('pointermove', function (e) {
+          if (!dragging) return;
+          const dx = e.clientX - lastX;
+          const dy = e.clientY - lastY;
+          angleY = dx * 0.008;
+          angleX = -dy * 0.008;
+          lastX = e.clientX;
+          lastY = e.clientY;
+          renderCloud();
+        });
+        window.addEventListener('pointerup', function () {
+          if (dragging) {
+            dragging = false;
+            angleX = 0.004;
+            angleY = 0.006;
+          }
+        });
+      }
+
+      // Authentic Skills & Repository Usage
+      const skillUsageData = [
+        { name: 'TypeScript & React', category: 'Frontend', repos: 4, usedIn: 'Zaiqa-Flame-Web, Story_1, chatbot, pizza-web', width: '92%' },
+        { name: 'Tailwind CSS & Vite', category: 'Frontend', repos: 3, usedIn: 'Zaiqa-Flame-Web, chatbot, pizza-web', width: '80%' },
+        { name: 'HTML5, CSS3 & Bootstrap', category: 'Frontend', repos: 3, usedIn: 'Portfolio, shayan-portfolio, Aptech Training', width: '80%' },
+        { name: 'Express.js & Gemini API', category: 'Backend', repos: 3, usedIn: 'Zaiqa-Flame-Web, chatbot, pizza-web', width: '76%' },
+        { name: 'MySQL & Relational Data', category: 'Backend', repos: 1, usedIn: 'Aptech Web Development Curriculum', width: '55%' },
+        { name: 'Git, GitHub & Cybersecurity', category: 'Tools', repos: 8, usedIn: 'All 8 Repositories, Key-logger, NED Academy', width: '95%' }
+      ];
+
+      const skillBarsList = document.getElementById('skill-bars-list');
+      function renderSkillBars(cat) {
+        if (!skillBarsList) return;
+        const filtered = cat === 'all' ? skillUsageData : skillUsageData.filter(function (s) { return s.category === cat; });
+        skillBarsList.innerHTML = filtered.map(function (s) {
+          return '<div class="flex flex-col gap-gutter-xs">' +
+            '<div class="flex items-center justify-between gap-gutter-sm">' +
+              '<span class="font-body text-title-md text-on-surface">' + s.name + '</span>' +
+              '<span class="font-body text-label-md text-primary tabular-nums">' + s.repos + ' ' + (s.repos === 1 ? 'source' : 'repos') + '</span>' +
+            '</div>' +
+            '<div class="h-2.5 w-full overflow-hidden rounded-full bg-surface-secondary border border-outline-subtle">' +
+              '<div class="h-full rounded-full bg-gradient-to-r from-primary to-cyan-highlight" style="width:' + s.width + '"></div>' +
+            '</div>' +
+            '<p class="font-body text-body-sm text-text-secondary">Used in: ' + s.usedIn + '</p>' +
+          '</div>';
+        }).join('');
+      }
+      renderSkillBars('all');
+
+      document.querySelectorAll('.skill-cat-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.skill-cat-btn').forEach(function (b) {
+            b.className = 'skill-cat-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary';
+          });
+          btn.className = 'skill-cat-btn rounded-full bg-primary px-3 py-1 font-body text-label-md text-on-primary';
+          renderSkillBars(btn.getAttribute('data-skill-cat'));
+        });
+      });
+
+      // Authentic GitHub Repositories (pre-seeded with live API refresh)
+      let reposData = [
+        {
+          name: 'Zaiqa-Flame-Web',
+          category: 'AI & Full-Stack',
+          language: 'TypeScript',
+          description: 'Full-stack restaurant web application powered by React, TypeScript, Tailwind CSS, Express.js, and Google Gemini API.',
+          problem: 'Modern food ordering sites need fast, responsive menus paired with interactive customer assistance.',
+          solution: 'Built a Vite + React + TypeScript frontend backed by Express.js and Gemini AI integration, deployed live on Vercel.',
+          features: ['Responsive restaurant UI', 'Express.js backend API', 'Google Gemini AI integration', 'Live Vercel deployment'],
+          architecture: 'React 19 + Vite + Tailwind CSS client communicating with an Express.js + @google/genai server.',
+          status: 'Live Demo',
+          html_url: 'https://github.com/Shayan-SE84/Zaiqa-Flame-Web',
+          homepage: 'https://zaiqa-flame-web.vercel.app',
+          stargazers_count: 0,
+          forks_count: 0,
+          updated_at: '2026-11-13',
+          featured: true
+        },
+        {
+          name: 'Story_1',
+          category: 'TypeScript',
+          language: 'TypeScript',
+          description: 'Interactive TypeScript web application deployed live on Vercel.',
+          problem: 'Delivering a clean, fast-loading interactive web experience using strict TypeScript.',
+          solution: 'Engineered a modular TypeScript application with production deployment on Vercel.',
+          features: ['TypeScript architecture', 'Production Vercel hosting', 'Responsive layout'],
+          architecture: 'Modular TypeScript frontend deployed via Vercel CI.',
+          status: 'Live Demo',
+          html_url: 'https://github.com/Shayan-SE84/Story_1',
+          homepage: 'https://story-1-ashy.vercel.app',
+          stargazers_count: 0,
+          forks_count: 0,
+          updated_at: '2026-11-10',
+          featured: true
+        },
+        {
+          name: 'chatbot',
+          category: 'AI & Full-Stack',
+          language: 'TypeScript',
+          description: 'AI conversational assistant with code syntax highlighting using Google Gemini API, React, Express, and PrismJS.',
+          problem: 'Developers need clear, syntax-highlighted responses when asking technical questions to an AI assistant.',
+          solution: 'Combined @google/genai and Express.js with a React + PrismJS interface for formatted code rendering.',
+          features: ['Gemini API conversational flow', 'PrismJS code block highlighting', 'Express.js API proxy', 'Tailwind CSS styling'],
+          architecture: 'React + TypeScript + PrismJS frontend paired with Express.js + @google/genai backend.',
+          status: 'Completed',
+          html_url: 'https://github.com/Shayan-SE84/chatbot',
+          homepage: '',
+          stargazers_count: 0,
+          forks_count: 0,
+          updated_at: '2026-10-30',
+          featured: true
+        },
+        {
+          name: 'pizza-web',
+          category: 'AI & Full-Stack',
+          language: 'TypeScript',
+          description: 'Interactive pizza ordering web application built with React, TypeScript, Tailwind CSS, Express, and Gemini API.',
+          problem: 'Creating an engaging menu browsing and ordering flow for a specialty food brand.',
+          solution: 'Developed a responsive React + Tailwind CSS storefront with Express backend support.',
+          features: ['Interactive menu UI', 'TypeScript components', 'Express + Gemini API setup'],
+          architecture: 'Vite + React + Tailwind CSS frontend with Express.js server.',
+          status: 'Completed',
+          html_url: 'https://github.com/Shayan-SE84/pizza-web',
+          homepage: '',
+          stargazers_count: 0,
+          forks_count: 0,
+          updated_at: '2026-09-30',
+          featured: true
+        },
+        {
+          name: 'Key-logger',
+          category: 'Cybersecurity',
+          language: 'Security Study',
+          description: 'Educational cybersecurity repository exploring endpoint input monitoring concepts from ethical hacking coursework.',
+          problem: 'Understanding how keylogging mechanisms operate in order to detect and defend against them.',
+          solution: 'Studied and documented input capture behavior in a controlled educational environment.',
+          features: ['Security research focus', 'Defensive awareness'],
+          architecture: 'Standalone educational security study repository.',
+          status: 'Educational',
+          html_url: 'https://github.com/Shayan-SE84/Key-logger',
+          homepage: '',
+          stargazers_count: 0,
+          forks_count: 0,
+          updated_at: '2026-10-21',
+          featured: false
+        },
+        {
+          name: 'Portfolio',
+          category: 'HTML',
+          language: 'HTML',
+          description: 'This is the First Portfolio — early HTML/CSS personal portfolio project.',
+          problem: 'Establishing an initial web presence to showcase foundational frontend skills.',
+          solution: 'Built a semantic HTML portfolio page from scratch.',
+          features: ['Semantic HTML5', 'Personal introduction layout'],
+          architecture: 'Static HTML & CSS website.',
+          status: 'Archived',
+          html_url: 'https://github.com/Shayan-SE84/Portfolio',
+          homepage: '',
+          stargazers_count: 0,
+          forks_count: 0,
+          updated_at: '2026-06-09',
+          featured: false
+        },
+        {
+          name: 'shayan-portfolio',
+          category: 'HTML',
+          language: 'Web',
+          description: 'Personal portfolio iteration exploring layout and presentation.',
+          problem: 'Iterating on developer portfolio structure and responsive sections.',
+          solution: 'Created a dedicated repository for portfolio experimentation.',
+          features: ['Portfolio layout', 'Responsive sections'],
+          architecture: 'Web frontend repository.',
+          status: 'Completed',
+          html_url: 'https://github.com/Shayan-SE84/shayan-portfolio',
+          homepage: '',
+          stargazers_count: 0,
+          forks_count: 0,
+          updated_at: '2026-06-09',
+          featured: false
+        },
+        {
+          name: 'Shayan-SE84',
+          category: 'HTML',
+          language: 'Markdown',
+          description: 'Aspiring Software Engineer | Web Development & Ethical Hacking (Cybersecurity) Enthusiast — GitHub Profile README.',
+          problem: 'Presenting verified education, skills, and GitHub activity clearly on my GitHub profile.',
+          solution: 'Authored a structured profile README with MAJU, Aptech, and NED Academy credentials.',
+          features: ['Verified bio & education', 'Skill badges', 'GitHub profile overview'],
+          architecture: 'GitHub special profile README repository.',
+          status: 'Active',
+          html_url: 'https://github.com/Shayan-SE84/Shayan-SE84',
+          homepage: '',
+          stargazers_count: 0,
+          forks_count: 0,
+          updated_at: '2026-03-14',
+          featured: false
+        }
+      ];
+
+      let projectState = safeGet('shayan_project_filters', { tab: 'featured', filter: 'all', search: '' });
+      let favorites = safeGet('shayan_favorite_projects', []);
+
+      const searchInput = document.getElementById('project-search');
+      if (searchInput && projectState.search) searchInput.value = projectState.search;
+
+      function syncFilterUI() {
+        document.querySelectorAll('.project-tab-btn').forEach(function (btn) {
+          const active = btn.getAttribute('data-project-tab') === projectState.tab;
+          btn.setAttribute('aria-selected', active ? 'true' : 'false');
+          btn.className = active
+            ? 'project-tab-btn rounded-sm bg-primary px-gutter-md py-1.5 font-body text-label-lg text-on-primary transition-colors'
+            : 'project-tab-btn rounded-sm px-gutter-md py-1.5 font-body text-label-lg text-text-secondary hover:text-on-surface transition-colors';
+        });
+        document.querySelectorAll('.project-filter-btn').forEach(function (btn) {
+          const active = btn.getAttribute('data-project-filter') === projectState.filter;
+          btn.className = active
+            ? 'project-filter-btn rounded-full bg-primary-container border border-primary/40 px-3 py-1 font-body text-label-md text-on-primary-container'
+            : 'project-filter-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary';
+        });
+      }
+
+      function renderProjects() {
+        const grid = document.getElementById('projects-grid');
+        const emptyEl = document.getElementById('projects-empty');
+        if (!grid || !emptyEl) return;
+
+        const q = (projectState.search || '').trim().toLowerCase();
+        const filtered = reposData.filter(function (r) {
+          if (projectState.tab === 'featured' && !r.featured) return false;
+          if (projectState.tab === 'favorites' && favorites.indexOf(r.name) === -1) return false;
+          if (projectState.filter !== 'all' && r.category !== projectState.filter && r.language !== projectState.filter) return false;
+          if (q && !(r.name.toLowerCase().includes(q) || r.description.toLowerCase().includes(q) || (r.language || '').toLowerCase().includes(q))) return false;
+          return true;
+        });
+
+        if (filtered.length === 0) {
+          grid.innerHTML = '';
+          emptyEl.removeAttribute('hidden');
+          return;
+        }
+        emptyEl.setAttribute('hidden', '');
+
+        grid.innerHTML = filtered.map(function (r) {
+          const isFav = favorites.indexOf(r.name) !== -1;
+          return '<article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg text-on-surface-card transition-colors duration-state-change hover:border-primary/60">' +
+            '<div class="flex flex-col gap-gutter-sm">' +
+              '<div class="flex items-start justify-between gap-gutter-sm">' +
+                '<span class="rounded-full border border-primary/30 bg-primary-container px-3 py-0.5 font-body text-label-md text-on-primary-container">' + (r.language || r.category) + '</span>' +
+                '<button type="button" data-fav-repo="' + r.name + '" aria-label="Bookmark ' + r.name + '" class="inline-flex h-8 w-8 items-center justify-center rounded-md border border-outline bg-surface-secondary text-' + (isFav ? 'primary' : 'text-secondary') + ' hover:border-primary hover:text-primary">' +
+                  '<span class="material-symbols-outlined text-title-md" aria-hidden="true">' + (isFav ? 'bookmark' : 'bookmark_border') + '</span>' +
+                '</button>' +
+              '</div>' +
+              '<h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">' + r.name + '</h3>' +
+              '<p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">' + r.description + '</p>' +
+            '</div>' +
+            '<div class="flex flex-col gap-gutter-md">' +
+              '<div class="flex items-center justify-between font-body text-body-sm text-text-secondary tabular-nums">' +
+                '<span>Stars: ' + r.stargazers_count + ' · Forks: ' + r.forks_count + '</span>' +
+                '<span>Updated ' + r.updated_at + '</span>' +
+              '</div>' +
+              '<footer class="flex flex-wrap items-center gap-gutter-sm border-t border-outline-subtle pt-gutter-sm">' +
+                '<button type="button" data-open-repo="' + r.name + '" class="inline-flex items-center gap-gutter-xs rounded-md bg-primary px-3 py-1.5 font-body text-label-md text-on-primary hover:brightness-110">Details</button>' +
+                '<a href="' + r.html_url + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs rounded-md border border-outline bg-surface-secondary px-3 py-1.5 font-body text-label-md text-on-surface hover:border-primary hover:text-primary">GitHub</a>' +
+                (r.homepage ? '<a href="' + r.homepage + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs rounded-md border border-primary/40 bg-primary-container px-3 py-1.5 font-body text-label-md text-on-primary-container hover:brightness-110">Live Demo</a>' : '') +
+              '</footer>' +
+            '</div>' +
+          '</article>';
+        }).join('');
+
+        grid.querySelectorAll('[data-fav-repo]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const name = btn.getAttribute('data-fav-repo');
+            const idx = favorites.indexOf(name);
+            if (idx === -1) favorites.push(name);
+            else favorites.splice(idx, 1);
+            safeSet('shayan_favorite_projects', favorites);
+            renderProjects();
+          });
+        });
+
+        grid.querySelectorAll('[data-open-repo]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const name = btn.getAttribute('data-open-repo');
+            const repo = reposData.find(function (x) { return x.name === name; });
+            if (repo) openProjectModal(repo);
+          });
+        });
+      }
+
+      // Project Modal
+      const modal = document.getElementById('project-modal');
+      const modalClose = document.getElementById('modal-close');
+      function openProjectModal(r) {
+        if (!modal) return;
+        document.getElementById('modal-category').textContent = (r.language || r.category) + ' · ' + r.status;
+        document.getElementById('modal-title').textContent = r.name;
+        document.getElementById('modal-body').innerHTML =
+          '<p>' + r.description + '</p>' +
+          '<div><h4 class="font-headline text-title-md text-on-surface mb-1">Problem Statement</h4><p>' + r.problem + '</p></div>' +
+          '<div><h4 class="font-headline text-title-md text-on-surface mb-1">Solution</h4><p>' + r.solution + '</p></div>' +
+          '<div><h4 class="font-headline text-title-md text-on-surface mb-1">Architecture</h4><p>' + r.architecture + '</p></div>' +
+          '<div><h4 class="font-headline text-title-md text-on-surface mb-1">Key Highlights</h4><ul class="list-disc pl-5 flex flex-col gap-1">' +
+            r.features.map(function (f) { return '<li>' + f + '</li>'; }).join('') +
+          '</ul></div>' +
+          '<div class="flex flex-wrap gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">' +
+            '<a href="' + r.html_url + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-md bg-primary px-gutter-md py-2 font-body text-label-lg text-on-primary">Inspect Repository</a>' +
+            (r.homepage ? '<a href="' + r.homepage + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-md border border-outline bg-surface-secondary px-gutter-md py-2 font-body text-label-lg text-on-surface hover:border-primary">Open Live Demo</a>' : '') +
+          '</div>';
+        modal.removeAttribute('hidden');
+      }
+      if (modalClose && modal) {
+        modalClose.addEventListener('click', function () { modal.setAttribute('hidden', ''); });
+        modal.addEventListener('click', function (e) { if (e.target === modal) modal.setAttribute('hidden', ''); });
+      }
+
+      document.querySelectorAll('.project-tab-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          projectState.tab = btn.getAttribute('data-project-tab');
+          safeSet('shayan_project_filters', projectState);
+          syncFilterUI();
+          renderProjects();
+        });
+      });
+      document.querySelectorAll('.project-filter-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          projectState.filter = btn.getAttribute('data-project-filter');
+          safeSet('shayan_project_filters', projectState);
+          syncFilterUI();
+          renderProjects();
+        });
+      });
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          projectState.search = searchInput.value;
+          safeSet('shayan_project_filters', projectState);
+          renderProjects();
+        });
+      }
+      const resetBtn = document.getElementById('reset-project-filters');
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          projectState = { tab: 'all', filter: 'all', search: '' };
+          if (searchInput) searchInput.value = '';
+          safeSet('shayan_project_filters', projectState);
+          syncFilterUI();
+          renderProjects();
+        });
+      }
+
+      syncFilterUI();
+      renderProjects();
+
+      // Live GitHub API refresh (graceful fallback if rate-limited/offline)
+      fetch('https://api.github.com/users/Shayan-SE84/repos?sort=updated&per_page=100')
+        .then(function (res) { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+        .then(function (liveRepos) {
+          if (!Array.isArray(liveRepos) || liveRepos.length === 0) return;
+          const countEl = document.getElementById('about-repo-count');
+          const badgeEl = document.getElementById('hero-repo-badge');
+          if (countEl) countEl.textContent = String(liveRepos.length);
+          if (badgeEl) badgeEl.textContent = liveRepos.length + ' Public Repos';
+          liveRepos.forEach(function (lr) {
+            const match = reposData.find(function (r) { return r.name === lr.name; });
+            if (match) {
+              match.stargazers_count = lr.stargazers_count || 0;
+              match.forks_count = lr.forks_count || 0;
+              if (lr.updated_at) match.updated_at = lr.updated_at.slice(0, 10);
+              if (lr.homepage) match.homepage = lr.homepage;
+              if (lr.description) match.description = lr.description;
+            }
+          });
+          renderProjects();
+        })
+        .catch(function () {
+          const statusEl = document.getElementById('github-sync-status');
+          if (statusEl) statusEl.querySelector('span:last-child').textContent = 'Cached GitHub Data';
+        });
+
+      // Certification filters
+      document.querySelectorAll('.cert-filter-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const cat = btn.getAttribute('data-cert-filter');
+          document.querySelectorAll('.cert-filter-btn').forEach(function (b) {
+            b.className = 'cert-filter-btn rounded-full border border-outline bg-surface-card px-3 py-1.5 font-body text-label-md text-text-secondary hover:border-primary';
+          });
+          btn.className = 'cert-filter-btn rounded-full bg-primary px-3 py-1.5 font-body text-label-md text-on-primary';
+          document.querySelectorAll('.cert-card').forEach(function (card) {
+            if (cat === 'all' || card.getAttribute('data-cert-cat') === cat) card.removeAttribute('hidden');
+            else card.setAttribute('hidden', '');
+          });
+        });
+      });
+
+      // Contact form with LocalStorage draft + validation + honest mailto handoff
+      const cfForm = document.getElementById('contact-form');
+      const cfName = document.getElementById('cf-name');
+      const cfEmail = document.getElementById('cf-email');
+      const cfSubject = document.getElementById('cf-subject');
+      const cfMessage = document.getElementById('cf-message');
+      const cfFeedback = document.getElementById('cf-feedback');
+
+      const savedDraft = safeGet('shayan_contact_draft', null);
+      if (savedDraft) {
+        if (cfName && savedDraft.name) cfName.value = savedDraft.name;
+        if (cfEmail && savedDraft.email) cfEmail.value = savedDraft.email;
+        if (cfSubject && savedDraft.subject) cfSubject.value = savedDraft.subject;
+        if (cfMessage && savedDraft.message) cfMessage.value = savedDraft.message;
+      }
+
+      [cfName, cfEmail, cfSubject, cfMessage].forEach(function (el) {
+        if (!el) return;
+        el.addEventListener('input', function () {
+          safeSet('shayan_contact_draft', {
+            name: cfName ? cfName.value : '',
+            email: cfEmail ? cfEmail.value : '',
+            subject: cfSubject ? cfSubject.value : '',
+            message: cfMessage ? cfMessage.value : ''
+          });
+        });
+      });
+
+      if (cfForm && cfFeedback) {
+        cfForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const name = cfName.value.trim();
+          const email = cfEmail.value.trim();
+          const subject = cfSubject.value.trim();
+          const message = cfMessage.value.trim();
+
+          if (!name || !email || !email.includes('@') || !subject || !message) {
+            cfFeedback.removeAttribute('hidden');
+            cfFeedback.className = 'rounded-md border border-error/50 bg-error/10 px-gutter-md py-3 font-body text-body-sm text-error';
+            cfFeedback.textContent = 'Please complete all fields with a valid email address before composing.';
+            return;
+          }
+
+          const mailtoUrl = 'mailto:shayankhan.1946a@gmail.com?subject=' +
+            encodeURIComponent('[' + name + '] ' + subject) +
+            '&body=' + encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + message);
+
+          cfFeedback.removeAttribute('hidden');
+          cfFeedback.className = 'rounded-md border border-primary/40 bg-primary-container px-gutter-md py-3 font-body text-body-sm text-on-primary-container';
+          cfFeedback.textContent = 'Opening your email client to send this message to shayankhan.1946a@gmail.com.';
+          window.location.href = mailtoUrl;
+        });
+      }
+
+      // GSAP Entrance Animations (progressive enhancement, never hides content if unavailable)
+      window.addEventListener('load', function () {
+        if (typeof gsap !== 'undefined' && !prefersReduced) {
+          if (typeof ScrollTrigger !== 'undefined') gsap.registerPlugin(ScrollTrigger);
+          gsap.from('.hero-stagger > *', { y: 18, opacity: 0, duration: 0.55, stagger: 0.08, ease: 'power2.out', clearProps: 'transform,opacity' });
+          gsap.from('.hero-portrait', { scale: 0.96, opacity: 0, duration: 0.65, ease: 'power2.out', clearProps: 'transform,opacity' });
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

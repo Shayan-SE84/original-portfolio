@@ -1,0 +1,882 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Featured Projects &amp; GitHub Integration — Shayan Khan</title>
+  <meta name="description" content="Featured Projects and live GitHub repository showcase for Shayan Khan (@Shayan-SE84).">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6aa3523115236e8b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#080F20',
+        'on-surface': '#FFFFFF',
+        'surface-secondary': '#0B1729',
+        'on-surface-secondary': '#FFFFFF',
+        'surface-card': '#101E32',
+        'on-surface-card': '#FFFFFF',
+        'surface-elevated': '#152640',
+        'on-surface-elevated': '#FFFFFF',
+        'primary': '#42B9F5',
+        'on-primary': '#080F20',
+        'secondary': '#2398D0',
+        'on-secondary': '#080F20',
+        'cyan-highlight': '#39C4F2',
+        'on-cyan-highlight': '#080F20',
+        'primary-container': '#0E2942',
+        'on-primary-container': '#81CFFF',
+        'text-secondary': '#A6B3C4',
+        'outline': '#253247',
+        'outline-subtle': '#1A273B',
+        'success': '#39C4F2',
+        'on-success': '#080F20',
+        'error': '#FF897D',
+        'on-error': '#410002',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col overflow-x-hidden">
+
+    <!-- GLOBAL NAVIGATION BAR (Shell Parity with ShayanKhanPortfolio.html) -->
+    <header id="navbar" class="sticky top-0 z-50 border-b border-outline-subtle bg-surface/85 backdrop-blur-md">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-gutter-md px-gutter-md py-3 lg:px-gutter-lg">
+        <!-- Left: Logo & Brand -->
+        <a href="../shayan-portfolio/ShayanKhanPortfolio.html#home" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md">
+          <div class="flex h-9 w-9 items-center justify-center rounded-md bg-gradient-to-br from-primary to-secondary text-on-primary shadow-md shadow-primary/20">
+            <span class="font-headline text-title-md" data-design-text-token="title-md">SK</span>
+          </div>
+          <span class="font-headline text-title-md text-on-surface whitespace-nowrap" data-design-text-token="title-md">Shayan Khan</span>
+        </a>
+
+        <!-- Center: Desktop Navigation (Projects Active) -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xs">
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#home" class="rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Home</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#about" class="rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">About</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#skills" class="rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Skills</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#experience" class="rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Experience</a>
+          <a href="#showcase" aria-current="page" class="rounded-md px-3 py-2 font-body text-label-lg text-primary bg-primary-container transition-colors duration-state-change">Projects</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#certifications" class="rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Certifications</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#education" class="rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Education</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#contact" class="rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <!-- Right: Hire Me CTA & Mobile Menu Toggle -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#contact" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm rounded-md bg-gradient-to-r from-primary to-secondary px-gutter-md py-2 text-on-primary shadow-md shadow-primary/20 transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-highlight whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">work</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Hire Me</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="inline-flex lg:hidden h-10 w-10 items-center justify-center rounded-md border border-outline bg-surface-card text-on-surface transition-colors hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" hidden class="lg:hidden border-t border-outline-subtle bg-surface-secondary px-gutter-md py-gutter-md">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-xs">
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#home" class="mobile-nav-link rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Home</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#about" class="mobile-nav-link rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">About</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#skills" class="mobile-nav-link rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Skills</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#experience" class="mobile-nav-link rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Experience</a>
+          <a href="#showcase" aria-current="page" class="mobile-nav-link rounded-md px-3 py-2.5 font-body text-label-lg text-primary bg-primary-container">Projects</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#certifications" class="mobile-nav-link rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Certifications</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#education" class="mobile-nav-link rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Education</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#contact" class="mobile-nav-link rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Contact</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#contact" class="mt-gutter-sm inline-flex items-center justify-center gap-gutter-sm rounded-md bg-gradient-to-r from-primary to-secondary px-gutter-md py-2.5 text-on-primary font-body text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">work</span>
+            <span>Hire Me</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="showcase" class="flex-1">
+      <!-- 1. GITHUB INTEGRATION & PROFILE TELEMETRY HEADER -->
+      <section class="relative overflow-hidden border-b border-outline-subtle bg-surface-secondary py-section">
+        <div aria-hidden="true" class="pointer-events-none absolute -top-24 right-1/4 h-80 w-80 rounded-full bg-primary/10 blur-3xl"></div>
+
+        <div class="relative mx-auto max-w-7xl px-gutter-md lg:px-gutter-lg">
+          <div class="mb-gutter-xl flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">GitHub REST API Showcase</span>
+              <h1 class="font-headline text-headline-lg-mobile lg:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+                Featured Projects &amp; Repositories
+              </h1>
+              <p class="font-body text-body-lg text-text-secondary max-w-prose text-pretty" data-design-text-token="body-lg">
+                Live repository telemetry, architecture breakdowns, and deployed web applications synced from <strong class="text-on-surface font-semibold">github.com/Shayan-SE84</strong>.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span id="api-status-pill" class="inline-flex items-center gap-gutter-xs rounded-full border border-primary/30 bg-primary-container px-gutter-md py-1.5 font-body text-label-md text-on-primary-container">
+                <span class="h-2 w-2 rounded-full bg-cyan-highlight"></span>
+                <span id="api-status-text">Synced with GitHub API</span>
+              </span>
+              <button id="refresh-github-btn" type="button" class="inline-flex items-center gap-gutter-xs rounded-md border border-outline bg-surface-card px-gutter-md py-2 font-body text-label-md text-on-surface hover:border-primary hover:text-primary transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">refresh</span>
+                <span>Refresh API</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- GitHub Profile Banner + 4 Authentic Metrics -->
+          <div class="grid grid-cols-1 gap-gutter-lg lg:grid-cols-12 items-stretch">
+            <!-- Profile Card -->
+            <article class="flex flex-col justify-between gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg lg:col-span-5">
+              <div class="flex items-center gap-gutter-md">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwx844fMGC3GuhRQjFhnrSolIpWytbruRgfidrUoZHyfsqzHhSxoJkYaqPY_UEhu31lRWBiIYGZ4x2RS0iDY8ZxUzTIDNlVbryvRgx3dP5hEgkL7cYsC47WZevNPsmZTU6gAAhhsznrndUNWFM4NHGuMs0gZupprNt6aUNCcPLgRSjY44-pAfkfdVPOq9E4oNoqeZ7Sl2y2GSXub98o0Do8tbDTxe_NFeh6kCXqh22PsScMaFz870U" alt="Shayan Khan GitHub Avatar" class="h-16 w-16 rounded-xl border border-primary/50 object-cover shrink-0" data-stitch-original-src="77dddf1078e15acb===../../images/shayan_avatar.jpg">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-gutter-xs">
+                    <h2 id="gh-name" class="font-headline text-title-lg text-on-surface truncate" data-design-text-token="title-lg">Shayan Khan</h2>
+                    <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">verified</span>
+                  </div>
+                  <p class="font-body text-body-sm text-primary">@Shayan-SE84 · Karachi</p>
+                  <p id="gh-bio" class="font-body text-body-sm text-text-secondary mt-1 line-clamp-2">Software Engineering Student at Muhammad Ali Jinnah University · Learning Web Development, Programming and Open Source</p>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-t border-outline-subtle pt-gutter-md">
+                <span id="gh-joined" class="font-body text-body-sm text-text-secondary tabular-nums">Member since Mar 2026</span>
+                <a href="https://github.com/Shayan-SE84" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs rounded-md bg-gradient-to-r from-primary to-secondary px-gutter-md py-2 font-body text-label-md text-on-primary hover:brightness-110">
+                  <span>View GitHub Profile</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Metrics + Language Distribution -->
+            <div class="flex flex-col justify-between gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg lg:col-span-7">
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+                <div class="rounded-md border border-outline-subtle bg-surface-secondary p-gutter-md">
+                  <p class="font-body text-label-md text-text-secondary">Public Repos</p>
+                  <p id="stat-repos" class="font-headline text-headline-md text-primary tabular-nums mt-1">8</p>
+                </div>
+                <div class="rounded-md border border-outline-subtle bg-surface-secondary p-gutter-md">
+                  <p class="font-body text-label-md text-text-secondary">Live Demos</p>
+                  <p id="stat-demos" class="font-headline text-headline-md text-cyan-highlight tabular-nums mt-1">2</p>
+                </div>
+                <div class="rounded-md border border-outline-subtle bg-surface-secondary p-gutter-md">
+                  <p class="font-body text-label-md text-text-secondary">Total Stars</p>
+                  <p id="stat-stars" class="font-headline text-headline-md text-on-surface tabular-nums mt-1">0</p>
+                </div>
+                <div class="rounded-md border border-outline-subtle bg-surface-secondary p-gutter-md">
+                  <p class="font-body text-label-md text-text-secondary">Total Forks</p>
+                  <p id="stat-forks" class="font-headline text-headline-md text-on-surface tabular-nums mt-1">0</p>
+                </div>
+              </div>
+
+              <!-- Repository Stack Breakdown -->
+              <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+                <div class="flex items-center justify-between font-body text-label-md">
+                  <span class="text-on-surface">Repository Stack Breakdown</span>
+                  <span class="text-text-secondary tabular-nums">TypeScript (4) · Web/HTML (3) · Security Study (1)</span>
+                </div>
+                <div class="flex h-3 w-full overflow-hidden rounded-full bg-surface-secondary border border-outline-subtle">
+                  <div class="h-full bg-primary" style="width: 50%" title="TypeScript: 4 repositories"></div>
+                  <div class="h-full bg-secondary" style="width: 37.5%" title="HTML &amp; Web: 3 repositories"></div>
+                  <div class="h-full bg-cyan-highlight" style="width: 12.5%" title="Cybersecurity Study: 1 repository"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. SPOTLIGHT CASE STUDY: ZAIQA-FLAME-WEB -->
+      <section class="py-section">
+        <div class="mx-auto max-w-7xl px-gutter-md lg:px-gutter-lg">
+          <div class="mb-gutter-lg flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-md text-primary uppercase tracking-wider">Featured Spotlight</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Flagship Deployment</h2>
+            </div>
+          </div>
+
+          <article class="grid grid-cols-1 gap-gutter-lg rounded-lg border border-primary/40 bg-surface-card p-gutter-lg lg:grid-cols-12 lg:p-gutter-xl">
+            <div class="flex flex-col justify-between gap-gutter-md lg:col-span-7">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full border border-primary/30 bg-primary-container px-3 py-1 font-body text-label-md text-on-primary-container">
+                    <span class="h-2 w-2 rounded-full bg-cyan-highlight"></span>
+                    <span>Live on Vercel</span>
+                  </span>
+                  <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">TypeScript · Full-Stack</span>
+                </div>
+
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Zaiqa-Flame-Web</h3>
+                <p class="font-body text-body-md text-text-secondary text-pretty" data-design-text-token="body-md">
+                  A full-stack restaurant web application built with React, TypeScript, Vite, Tailwind CSS, Express.js, and Google Gemini API (`@google/genai`), engineered for responsive menu browsing and interactive customer assistance.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md border-y border-outline-subtle py-gutter-md">
+                <div>
+                  <h4 class="font-headline text-title-md text-on-surface mb-1">Problem &amp; Solution</h4>
+                  <p class="font-body text-body-sm text-text-secondary">Replaced static restaurant menus with a fast Vite + React interface backed by Express and Gemini AI assistance.</p>
+                </div>
+                <div>
+                  <h4 class="font-headline text-title-md text-on-surface mb-1">Architecture</h4>
+                  <p class="font-body text-body-sm text-text-secondary">React + Tailwind CSS client paired with an Express.js API layer and `@google/genai` SDK.</p>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <a href="https://zaiqa-flame-web.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs rounded-md bg-gradient-to-r from-primary to-secondary px-gutter-md py-2.5 font-body text-label-lg text-on-primary hover:brightness-110">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">rocket_launch</span>
+                  <span>Open Live Demo</span>
+                </a>
+                <a href="https://github.com/Shayan-SE84/Zaiqa-Flame-Web" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs rounded-md border border-outline bg-surface-secondary px-gutter-md py-2.5 font-body text-label-lg text-on-surface hover:border-primary hover:text-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">code</span>
+                  <span>Inspect Repository</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Technical Spec Summary Box -->
+            <div class="flex flex-col justify-between gap-gutter-md rounded-md border border-outline bg-surface-secondary p-gutter-lg lg:col-span-5">
+              <div>
+                <h4 class="font-headline text-title-md text-on-surface mb-gutter-sm">Verified Package Dependencies</h4>
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="rounded-full border border-primary/30 bg-primary-container px-3 py-1 font-body text-label-md text-on-primary-container">react</span>
+                  <span class="rounded-full border border-primary/30 bg-primary-container px-3 py-1 font-body text-label-md text-on-primary-container">typescript</span>
+                  <span class="rounded-full border border-outline bg-surface-card px-3 py-1 font-body text-label-md text-text-secondary">@google/genai</span>
+                  <span class="rounded-full border border-outline bg-surface-card px-3 py-1 font-body text-label-md text-text-secondary">express</span>
+                  <span class="rounded-full border border-outline bg-surface-card px-3 py-1 font-body text-label-md text-text-secondary">tailwindcss</span>
+                  <span class="rounded-full border border-outline bg-surface-card px-3 py-1 font-body text-label-md text-text-secondary">vite</span>
+                  <span class="rounded-full border border-outline bg-surface-card px-3 py-1 font-body text-label-md text-text-secondary">lucide-react</span>
+                  <span class="rounded-full border border-outline bg-surface-card px-3 py-1 font-body text-label-md text-text-secondary">motion</span>
+                </div>
+              </div>
+
+              <div class="border-t border-outline-subtle pt-gutter-md flex flex-col gap-gutter-xs font-body text-body-sm text-text-secondary tabular-nums">
+                <div class="flex justify-between">
+                  <span>Primary Language</span>
+                  <span class="text-on-surface">TypeScript</span>
+                </div>
+                <div class="flex justify-between">
+                  <span>Deployment</span>
+                  <span class="text-primary">zaiqa-flame-web.vercel.app</span>
+                </div>
+                <div class="flex justify-between">
+                  <span>Last Updated</span>
+                  <span class="text-on-surface">2026-11-13</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3. INTERACTIVE REPOSITORY EXPLORER -->
+      <section class="bg-surface-secondary py-section border-t border-outline-subtle">
+        <div class="mx-auto max-w-7xl px-gutter-md lg:px-gutter-lg">
+          <div class="mb-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-md text-primary uppercase tracking-wider">All Repositories</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Explore GitHub Repositories</h2>
+          </div>
+
+          <!-- Filter & Search Controls -->
+          <div class="mb-gutter-xl flex flex-col gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-md lg:p-gutter-lg">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+              <!-- Tabs -->
+              <div class="inline-flex rounded-md border border-outline bg-surface-secondary p-1" role="tablist" aria-label="Repository view">
+                <button type="button" role="tab" aria-selected="true" data-project-tab="all" class="project-tab-btn rounded-sm bg-primary px-gutter-md py-1.5 font-body text-label-md sm:text-label-lg text-on-primary transition-colors">All (8)</button>
+                <button type="button" role="tab" aria-selected="false" data-project-tab="featured" class="project-tab-btn rounded-sm px-gutter-md py-1.5 font-body text-label-md sm:text-label-lg text-text-secondary hover:text-on-surface transition-colors">Featured (4)</button>
+                <button type="button" role="tab" aria-selected="false" data-project-tab="favorites" class="project-tab-btn rounded-sm px-gutter-md py-1.5 font-body text-label-md sm:text-label-lg text-text-secondary hover:text-on-surface transition-colors">Saved</button>
+              </div>
+
+              <!-- Search + Sort -->
+              <div class="flex flex-wrap items-center gap-gutter-sm w-full sm:w-auto">
+                <div class="relative flex-1 sm:w-64">
+                  <span class="material-symbols-outlined pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-title-md text-text-secondary" aria-hidden="true">search</span>
+                  <input id="project-search" type="search" placeholder="Search repositories..." aria-label="Search repositories" class="w-full rounded-md border border-outline bg-surface-secondary pl-10 pr-gutter-md py-2 font-body text-body-md text-on-surface placeholder:text-text-secondary/60 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary">
+                </div>
+                <select id="project-sort" aria-label="Sort repositories" class="rounded-md border border-outline bg-surface-secondary px-3 py-2 font-body text-body-sm text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <option value="updated">Recently Updated</option>
+                  <option value="demos">Live Demos First</option>
+                  <option value="alpha">Alphabetical</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Category Pills -->
+            <div class="flex flex-wrap items-center gap-gutter-sm border-t border-outline-subtle pt-gutter-md">
+              <span class="font-body text-label-md text-text-secondary mr-1">Category:</span>
+              <button type="button" data-project-filter="all" class="project-filter-btn rounded-full bg-primary-container border border-primary/40 px-3 py-1 font-body text-label-md text-on-primary-container">All</button>
+              <button type="button" data-project-filter="TypeScript" class="project-filter-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary">TypeScript</button>
+              <button type="button" data-project-filter="AI &amp; Full-Stack" class="project-filter-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary">AI &amp; Full-Stack</button>
+              <button type="button" data-project-filter="HTML" class="project-filter-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary">HTML &amp; Portfolio</button>
+              <button type="button" data-project-filter="Cybersecurity" class="project-filter-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary">Cybersecurity</button>
+            </div>
+          </div>
+
+          <!-- Grid -->
+          <div id="projects-grid" class="grid grid-cols-1 gap-gutter-lg md:grid-cols-2 lg:grid-cols-3 items-stretch"></div>
+
+          <!-- Empty State -->
+          <div id="projects-empty" hidden class="rounded-lg border border-outline bg-surface-card p-gutter-xl text-center">
+            <span class="material-symbols-outlined text-headline-lg text-primary mb-gutter-sm" aria-hidden="true">search_off</span>
+            <h3 class="font-headline text-title-lg text-on-surface mb-gutter-xs">No matching repositories</h3>
+            <p class="font-body text-body-md text-text-secondary mb-gutter-md">Try clearing your search query or resetting category filters.</p>
+            <button id="reset-project-filters" type="button" class="rounded-md bg-primary px-gutter-md py-2 font-body text-label-lg text-on-primary">Reset Filters</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER (Shell Parity with ShayanKhanPortfolio.html) -->
+    <footer class="border-t border-outline-subtle bg-surface py-gutter-xl">
+      <div class="mx-auto flex max-w-7xl flex-col gap-gutter-lg px-gutter-md lg:px-gutter-lg">
+        <div class="flex flex-col justify-between gap-gutter-lg md:flex-row md:items-center">
+          <div class="flex flex-col gap-gutter-xs max-w-md">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="flex h-8 w-8 items-center justify-center rounded-md bg-gradient-to-br from-primary to-secondary text-on-primary font-headline text-label-lg">SK</div>
+              <span class="font-headline text-title-lg text-on-surface">Shayan Khan</span>
+            </div>
+            <p class="font-body text-body-sm text-text-secondary">
+              Software Engineering student at MAJU building full-stack web applications and exploring cybersecurity.
+            </p>
+          </div>
+
+          <nav aria-label="Footer Navigation" class="flex flex-wrap gap-gutter-md font-body text-label-md text-text-secondary">
+            <a href="../shayan-portfolio/ShayanKhanPortfolio.html#home" class="hover:text-primary">Home</a>
+            <a href="../shayan-portfolio/ShayanKhanPortfolio.html#about" class="hover:text-primary">About</a>
+            <a href="../shayan-portfolio/ShayanKhanPortfolio.html#skills" class="hover:text-primary">Skills</a>
+            <a href="#showcase" class="hover:text-primary">Projects</a>
+            <a href="../shayan-portfolio/ShayanKhanPortfolio.html#education" class="hover:text-primary">Education</a>
+            <a href="../shayan-portfolio/ShayanKhanPortfolio.html#contact" class="hover:text-primary">Contact</a>
+          </nav>
+
+          <button id="back-to-top" type="button" aria-label="Back to top" class="inline-flex self-start md:self-auto items-center gap-gutter-xs rounded-md border border-outline bg-surface-card px-3 py-2 font-body text-label-md text-on-surface hover:border-primary hover:text-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_upward</span>
+            <span>Back to Top</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col items-start justify-between gap-gutter-sm border-t border-outline-subtle pt-gutter-md sm:flex-row sm:items-center font-body text-body-sm text-text-secondary">
+          <p>© <span id="copyright-year">2026</span> Shayan Khan. All rights reserved.</p>
+          <a href="mailto:shayankhan.1946a@gmail.com" class="hover:text-primary">shayankhan.1946a@gmail.com</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- PROJECT ARCHITECTURE & DETAILS MODAL -->
+  <div id="project-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center bg-surface/80 p-gutter-md backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-lg border border-outline bg-surface-card p-gutter-lg lg:p-gutter-xl shadow-2xl">
+      <div class="flex items-start justify-between gap-gutter-md border-b border-outline-subtle pb-gutter-md mb-gutter-md">
+        <div>
+          <span id="modal-category" class="font-body text-label-md text-primary"></span>
+          <h3 id="modal-title" class="font-headline text-headline-md text-on-surface mt-1"></h3>
+        </div>
+        <button id="modal-close" type="button" aria-label="Close project details" class="inline-flex h-9 w-9 items-center justify-center rounded-md border border-outline bg-surface-secondary text-text-secondary hover:border-primary hover:text-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="modal-body" class="flex flex-col gap-gutter-md font-body text-body-md text-text-secondary"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      function safeGet(key, fallback) {
+        try {
+          const val = window.localStorage.getItem(key);
+          return val ? JSON.parse(val) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+      function safeSet(key, val) {
+        try {
+          window.localStorage.setItem(key, JSON.stringify(val));
+        } catch (e) {}
+      }
+
+      const yearEl = document.getElementById('copyright-year');
+      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+      // Mobile menu
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileIcon = document.getElementById('mobile-menu-icon');
+      if (mobileBtn && mobileMenu && mobileIcon) {
+        mobileBtn.addEventListener('click', function () {
+          const isHidden = mobileMenu.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenu.removeAttribute('hidden');
+            mobileBtn.setAttribute('aria-expanded', 'true');
+            mobileIcon.textContent = 'close';
+          } else {
+            mobileMenu.setAttribute('hidden', '');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+            mobileIcon.textContent = 'menu';
+          }
+        });
+      }
+
+      const backToTop = document.getElementById('back-to-top');
+      if (backToTop) {
+        backToTop.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      let reposData = [
+        {
+          name: 'Zaiqa-Flame-Web',
+          category: 'AI & Full-Stack',
+          language: 'TypeScript',
+          description: 'Full-stack restaurant web application powered by React, TypeScript, Tailwind CSS, Express.js, and Google Gemini API.',
+          problem: 'Modern food ordering sites need fast, responsive menus paired with interactive customer assistance.',
+          solution: 'Built a Vite + React + TypeScript frontend backed by Express.js and Gemini AI integration, deployed live on Vercel.',
+          features: ['Responsive restaurant UI', 'Express.js backend API', 'Google Gemini AI integration', 'Live Vercel deployment'],
+          architecture: 'React + Vite + Tailwind CSS client communicating with an Express.js + @google/genai server.',
+          tech: ['TypeScript', 'React', 'Tailwind CSS', 'Express.js', '@google/genai'],
+          status: 'Live Demo',
+          html_url: 'https://github.com/Shayan-SE84/Zaiqa-Flame-Web',
+          homepage: 'https://zaiqa-flame-web.vercel.app',
+          stargazers_count: 0,
+          forks_count: 0,
+          updated_at: '2026-11-13',
+          featured: true
+        },
+        {
+          name: 'Story_1',
+          category: 'TypeScript',
+          language: 'TypeScript',
+          description: 'Interactive TypeScript web application deployed live on Vercel.',
+          problem: 'Delivering a clean, fast-loading interactive web experience using strict TypeScript.',
+          solution: 'Engineered a modular TypeScript application with production deployment on Vercel.',
+          features: ['TypeScript architecture', 'Production Vercel hosting', 'Responsive layout'],
+          architecture: 'Modular TypeScript frontend deployed via Vercel CI.',
+          tech: ['TypeScript', 'Vercel'],
+          status: 'Live Demo',
+          html_url: 'https://github.com/Shayan-SE84/Story_1',
+          homepage: 'https://story-1-ashy.vercel.app',
+          stargazers_count: 0,
+          forks_count: 0,
+          updated_at: '2026-11-10',
+          featured: true
+        },
+        {
+          name: 'chatbot',
+          category: 'AI & Full-Stack',
+          language: 'TypeScript',
+          description: 'AI conversational assistant with code syntax highlighting using Google Gemini API, React, Express, and PrismJS.',
+          problem: 'Developers need clear, syntax-highlighted responses when asking technical questions to an AI assistant.',
+          solution: 'Combined @google/genai and Express.js with a React + PrismJS interface for formatted code rendering.',
+          features: ['Gemini API conversational flow', 'PrismJS code block highlighting', 'Express.js API proxy', 'Tailwind CSS styling'],
+          architecture: 'React + TypeScript + PrismJS frontend paired with Express.js + @google/genai backend.',
+          tech: ['TypeScript', 'React', 'PrismJS', 'Express.js', '@google/genai'],
+          status: 'Completed',
+          html_url: 'https://github.com/Shayan-SE84/chatbot',
+          homepage: '',
+          stargazers_count: 0,
+          forks_count: 0,
+          updated_at: '2026-10-30',
+          featured: true
+        },
+        {
+          name: 'pizza-web',
+          category: 'AI & Full-Stack',
+          language: 'TypeScript',
+          description: 'Interactive pizza ordering web application built with React, TypeScript, Tailwind CSS, Express, and Gemini API.',
+          problem: 'Creating an engaging menu browsing and ordering flow for a specialty food brand.',
+          solution: 'Developed a responsive React + Tailwind CSS storefront with Express backend support.',
+          features: ['Interactive menu UI', 'TypeScript components', 'Express + Gemini API setup'],
+          architecture: 'Vite + React + Tailwind CSS frontend with Express.js server.',
+          tech: ['TypeScript', 'React', 'Tailwind CSS', 'Express.js'],
+          status: 'Completed',
+          html_url: 'https://github.com/Shayan-SE84/pizza-web',
+          homepage: '',
+          stargazers_count: 0,
+          forks_count: 0,
+          updated_at: '2026-09-30',
+          featured: true
+        },
+        {
+          name: 'Key-logger',
+          category: 'Cybersecurity',
+          language: 'Security Study',
+          description: 'Educational cybersecurity repository exploring endpoint input monitoring concepts from ethical hacking coursework.',
+          problem: 'Understanding how keylogging mechanisms operate in order to detect and defend against them.',
+          solution: 'Studied and documented input capture behavior in a controlled educational environment.',
+          features: ['Security research focus', 'Defensive awareness'],
+          architecture: 'Standalone educational security study repository.',
+          tech: ['Cybersecurity', 'Ethical Hacking'],
+          status: 'Educational',
+          html_url: 'https://github.com/Shayan-SE84/Key-logger',
+          homepage: '',
+          stargazers_count: 0,
+          forks_count: 0,
+          updated_at: '2026-10-21',
+          featured: false
+        },
+        {
+          name: 'Portfolio',
+          category: 'HTML',
+          language: 'HTML',
+          description: 'This is the First Portfolio — early HTML/CSS personal portfolio project.',
+          problem: 'Establishing an initial web presence to showcase foundational frontend skills.',
+          solution: 'Built a semantic HTML portfolio page from scratch.',
+          features: ['Semantic HTML5', 'Personal introduction layout'],
+          architecture: 'Static HTML & CSS website.',
+          tech: ['HTML5', 'CSS3'],
+          status: 'Archived',
+          html_url: 'https://github.com/Shayan-SE84/Portfolio',
+          homepage: '',
+          stargazers_count: 0,
+          forks_count: 0,
+          updated_at: '2026-06-09',
+          featured: false
+        },
+        {
+          name: 'shayan-portfolio',
+          category: 'HTML',
+          language: 'Web',
+          description: 'Personal portfolio iteration exploring layout and presentation.',
+          problem: 'Iterating on developer portfolio structure and responsive sections.',
+          solution: 'Created a dedicated repository for portfolio experimentation.',
+          features: ['Portfolio layout', 'Responsive sections'],
+          architecture: 'Web frontend repository.',
+          tech: ['HTML', 'CSS', 'JavaScript'],
+          status: 'Completed',
+          html_url: 'https://github.com/Shayan-SE84/shayan-portfolio',
+          homepage: '',
+          stargazers_count: 0,
+          forks_count: 0,
+          updated_at: '2026-06-09',
+          featured: false
+        },
+        {
+          name: 'Shayan-SE84',
+          category: 'HTML',
+          language: 'Markdown',
+          description: 'Aspiring Software Engineer | Web Development & Ethical Hacking (Cybersecurity) Enthusiast — GitHub Profile README.',
+          problem: 'Presenting verified education, skills, and GitHub activity clearly on my GitHub profile.',
+          solution: 'Authored a structured profile README with MAJU, Aptech, and NED Academy credentials.',
+          features: ['Verified bio & education', 'Skill badges', 'GitHub profile overview'],
+          architecture: 'GitHub special profile README repository.',
+          tech: ['Markdown', 'GitHub'],
+          status: 'Active',
+          html_url: 'https://github.com/Shayan-SE84/Shayan-SE84',
+          homepage: '',
+          stargazers_count: 0,
+          forks_count: 0,
+          updated_at: '2026-03-14',
+          featured: false
+        }
+      ];
+
+      let state = safeGet('shayan_showcase_filters', { tab: 'all', filter: 'all', search: '', sort: 'updated' });
+      let favorites = safeGet('shayan_favorite_projects', []);
+
+      const searchInput = document.getElementById('project-search');
+      const sortSelect = document.getElementById('project-sort');
+      if (searchInput && state.search) searchInput.value = state.search;
+      if (sortSelect && state.sort) sortSelect.value = state.sort;
+
+      function syncUI() {
+        document.querySelectorAll('.project-tab-btn').forEach(function (btn) {
+          const active = btn.getAttribute('data-project-tab') === state.tab;
+          btn.setAttribute('aria-selected', active ? 'true' : 'false');
+          btn.className = active
+            ? 'project-tab-btn rounded-sm bg-primary px-gutter-md py-1.5 font-body text-label-md sm:text-label-lg text-on-primary transition-colors'
+            : 'project-tab-btn rounded-sm px-gutter-md py-1.5 font-body text-label-md sm:text-label-lg text-text-secondary hover:text-on-surface transition-colors';
+        });
+        document.querySelectorAll('.project-filter-btn').forEach(function (btn) {
+          const active = btn.getAttribute('data-project-filter') === state.filter;
+          btn.className = active
+            ? 'project-filter-btn rounded-full bg-primary-container border border-primary/40 px-3 py-1 font-body text-label-md text-on-primary-container'
+            : 'project-filter-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary';
+        });
+      }
+
+      function renderProjects() {
+        const grid = document.getElementById('projects-grid');
+        const emptyEl = document.getElementById('projects-empty');
+        if (!grid || !emptyEl) return;
+
+        const q = (state.search || '').trim().toLowerCase();
+        let list = reposData.filter(function (r) {
+          if (state.tab === 'featured' && !r.featured) return false;
+          if (state.tab === 'favorites' && favorites.indexOf(r.name) === -1) return false;
+          if (state.filter !== 'all' && r.category !== state.filter && r.language !== state.filter) return false;
+          if (q && !(r.name.toLowerCase().includes(q) || r.description.toLowerCase().includes(q) || r.tech.join(' ').toLowerCase().includes(q))) return false;
+          return true;
+        });
+
+        if (state.sort === 'alpha') {
+          list.sort(function (a, b) { return a.name.localeCompare(b.name); });
+        } else if (state.sort === 'demos') {
+          list.sort(function (a, b) { return (b.homepage ? 1 : 0) - (a.homepage ? 1 : 0); });
+        } else {
+          list.sort(function (a, b) { return b.updated_at.localeCompare(a.updated_at); });
+        }
+
+        if (list.length === 0) {
+          grid.innerHTML = '';
+          emptyEl.removeAttribute('hidden');
+          return;
+        }
+        emptyEl.setAttribute('hidden', '');
+
+        grid.innerHTML = list.map(function (r) {
+          const isFav = favorites.indexOf(r.name) !== -1;
+          return '<article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg text-on-surface-card transition-colors duration-state-change hover:border-primary/60">' +
+            '<div class="flex flex-col gap-gutter-sm">' +
+              '<div class="flex items-start justify-between gap-gutter-sm">' +
+                '<span class="rounded-full border border-primary/30 bg-primary-container px-3 py-0.5 font-body text-label-md text-on-primary-container">' + (r.language || r.category) + '</span>' +
+                '<button type="button" data-fav-repo="' + r.name + '" aria-label="Bookmark ' + r.name + '" class="inline-flex h-8 w-8 items-center justify-center rounded-md border border-outline bg-surface-secondary text-' + (isFav ? 'primary' : 'text-secondary') + ' hover:border-primary hover:text-primary">' +
+                  '<span class="material-symbols-outlined text-title-md" aria-hidden="true">' + (isFav ? 'bookmark' : 'bookmark_border') + '</span>' +
+                '</button>' +
+              '</div>' +
+              '<h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">' + r.name + '</h3>' +
+              '<p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">' + r.description + '</p>' +
+              '<div class="flex flex-wrap gap-gutter-xs pt-1">' +
+                r.tech.slice(0, 3).map(function (t) {
+                  return '<span class="rounded-full border border-outline bg-surface-secondary px-2.5 py-0.5 font-body text-label-md text-text-secondary">' + t + '</span>';
+                }).join('') +
+              '</div>' +
+            '</div>' +
+            '<div class="flex flex-col gap-gutter-md">' +
+              '<div class="flex items-center justify-between font-body text-body-sm text-text-secondary tabular-nums">' +
+                '<span>Stars: ' + r.stargazers_count + ' · Forks: ' + r.forks_count + '</span>' +
+                '<span>Updated ' + r.updated_at + '</span>' +
+              '</div>' +
+              '<footer class="flex flex-wrap items-center gap-gutter-sm border-t border-outline-subtle pt-gutter-sm">' +
+                '<button type="button" data-open-repo="' + r.name + '" class="inline-flex items-center gap-gutter-xs rounded-md bg-primary px-3 py-1.5 font-body text-label-md text-on-primary hover:brightness-110">Inspect Details</button>' +
+                '<a href="' + r.html_url + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs rounded-md border border-outline bg-surface-secondary px-3 py-1.5 font-body text-label-md text-on-surface hover:border-primary hover:text-primary">GitHub</a>' +
+                (r.homepage ? '<a href="' + r.homepage + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs rounded-md border border-primary/40 bg-primary-container px-3 py-1.5 font-body text-label-md text-on-primary-container hover:brightness-110">Live Demo</a>' : '') +
+              '</footer>' +
+            '</div>' +
+          '</article>';
+        }).join('');
+
+        grid.querySelectorAll('[data-fav-repo]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const name = btn.getAttribute('data-fav-repo');
+            const idx = favorites.indexOf(name);
+            if (idx === -1) favorites.push(name);
+            else favorites.splice(idx, 1);
+            safeSet('shayan_favorite_projects', favorites);
+            renderProjects();
+          });
+        });
+
+        grid.querySelectorAll('[data-open-repo]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const name = btn.getAttribute('data-open-repo');
+            const repo = reposData.find(function (x) { return x.name === name; });
+            if (repo) openModal(repo);
+          });
+        });
+      }
+
+      const modal = document.getElementById('project-modal');
+      const modalClose = document.getElementById('modal-close');
+      function openModal(r) {
+        if (!modal) return;
+        document.getElementById('modal-category').textContent = (r.language || r.category) + ' · ' + r.status;
+        document.getElementById('modal-title').textContent = r.name;
+        document.getElementById('modal-body').innerHTML =
+          '<p>' + r.description + '</p>' +
+          '<div><h4 class="font-headline text-title-md text-on-surface mb-1">Problem Statement</h4><p>' + r.problem + '</p></div>' +
+          '<div><h4 class="font-headline text-title-md text-on-surface mb-1">Solution</h4><p>' + r.solution + '</p></div>' +
+          '<div><h4 class="font-headline text-title-md text-on-surface mb-1">Architecture</h4><p>' + r.architecture + '</p></div>' +
+          '<div><h4 class="font-headline text-title-md text-on-surface mb-1">Key Highlights</h4><ul class="list-disc pl-5 flex flex-col gap-1">' +
+            r.features.map(function (f) { return '<li>' + f + '</li>'; }).join('') +
+          '</ul></div>' +
+          '<div class="flex flex-wrap gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">' +
+            '<a href="' + r.html_url + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-md bg-primary px-gutter-md py-2 font-body text-label-lg text-on-primary">Inspect Repository</a>' +
+            (r.homepage ? '<a href="' + r.homepage + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-md border border-outline bg-surface-secondary px-gutter-md py-2 font-body text-label-lg text-on-surface hover:border-primary">Open Live Demo</a>' : '') +
+          '</div>';
+        modal.removeAttribute('hidden');
+      }
+      if (modalClose && modal) {
+        modalClose.addEventListener('click', function () { modal.setAttribute('hidden', ''); });
+        modal.addEventListener('click', function (e) { if (e.target === modal) modal.setAttribute('hidden', ''); });
+      }
+
+      document.querySelectorAll('.project-tab-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.tab = btn.getAttribute('data-project-tab');
+          safeSet('shayan_showcase_filters', state);
+          syncUI();
+          renderProjects();
+        });
+      });
+      document.querySelectorAll('.project-filter-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.filter = btn.getAttribute('data-project-filter');
+          safeSet('shayan_showcase_filters', state);
+          syncUI();
+          renderProjects();
+        });
+      });
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          state.search = searchInput.value;
+          safeSet('shayan_showcase_filters', state);
+          renderProjects();
+        });
+      }
+      if (sortSelect) {
+        sortSelect.addEventListener('change', function () {
+          state.sort = sortSelect.value;
+          safeSet('shayan_showcase_filters', state);
+          renderProjects();
+        });
+      }
+      const resetBtn = document.getElementById('reset-project-filters');
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          state = { tab: 'all', filter: 'all', search: '', sort: 'updated' };
+          if (searchInput) searchInput.value = '';
+          if (sortSelect) sortSelect.value = 'updated';
+          safeSet('shayan_showcase_filters', state);
+          syncUI();
+          renderProjects();
+        });
+      }
+
+      function fetchGitHub() {
+        const statusText = document.getElementById('api-status-text');
+        if (statusText) statusText.textContent = 'Syncing GitHub API...';
+        Promise.all([
+          fetch('https://api.github.com/users/Shayan-SE84').then(function (r) { if (!r.ok) throw new Error(); return r.json(); }),
+          fetch('https://api.github.com/users/Shayan-SE84/repos?sort=updated&per_page=100').then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+        ]).then(function (results) {
+          const user = results[0];
+          const liveRepos = results[1];
+          if (user && user.name) {
+            const bioEl = document.getElementById('gh-bio');
+            if (bioEl && user.bio) bioEl.textContent = user.bio;
+          }
+          if (Array.isArray(liveRepos) && liveRepos.length > 0) {
+            let stars = 0;
+            let forks = 0;
+            let demos = 0;
+            liveRepos.forEach(function (lr) {
+              stars += lr.stargazers_count || 0;
+              forks += lr.forks_count || 0;
+              if (lr.homepage) demos++;
+              const match = reposData.find(function (x) { return x.name === lr.name; });
+              if (match) {
+                match.stargazers_count = lr.stargazers_count || 0;
+                match.forks_count = lr.forks_count || 0;
+                if (lr.updated_at) match.updated_at = lr.updated_at.slice(0, 10);
+                if (lr.homepage) match.homepage = lr.homepage;
+                if (lr.description) match.description = lr.description;
+              }
+            });
+            document.getElementById('stat-repos').textContent = String(liveRepos.length);
+            document.getElementById('stat-demos').textContent = String(demos);
+            document.getElementById('stat-stars').textContent = String(stars);
+            document.getElementById('stat-forks').textContent = String(forks);
+            if (statusText) statusText.textContent = 'Synced with GitHub API';
+            renderProjects();
+          }
+        }).catch(function () {
+          if (statusText) statusText.textContent = 'Cached GitHub Snapshot';
+        });
+      }
+
+      const refreshBtn = document.getElementById('refresh-github-btn');
+      if (refreshBtn) refreshBtn.addEventListener('click', fetchGitHub);
+
+      syncUI();
+      renderProjects();
+      fetchGitHub();
+    })();
+  </script>
+
+
+</body></html>

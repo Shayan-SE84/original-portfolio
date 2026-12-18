@@ -1,0 +1,550 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills &amp; Expertise — Shayan Khan</title>
+  <meta name="description" content="Interactive 3D skill cloud and repository-backed technical proficiency showcase for Shayan Khan.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6aa3523115236e8b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#080F20',
+        'on-surface': '#FFFFFF',
+        'surface-secondary': '#0B1729',
+        'on-surface-secondary': '#FFFFFF',
+        'surface-card': '#101E32',
+        'on-surface-card': '#FFFFFF',
+        'surface-elevated': '#152640',
+        'on-surface-elevated': '#FFFFFF',
+        'primary': '#42B9F5',
+        'on-primary': '#080F20',
+        'secondary': '#2398D0',
+        'on-secondary': '#080F20',
+        'cyan-highlight': '#39C4F2',
+        'on-cyan-highlight': '#080F20',
+        'primary-container': '#0E2942',
+        'on-primary-container': '#81CFFF',
+        'text-secondary': '#A6B3C4',
+        'outline': '#253247',
+        'outline-subtle': '#1A273B',
+        'success': '#39C4F2',
+        'on-success': '#080F20',
+        'error': '#FF897D',
+        'on-error': '#410002',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col overflow-x-hidden">
+
+    <!-- GLOBAL NAVIGATION BAR (Shell Parity) -->
+    <header id="navbar" class="sticky top-0 z-50 border-b border-outline-subtle bg-surface/85 backdrop-blur-md">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-gutter-md px-gutter-md py-3 lg:px-gutter-lg">
+        <a href="../shayan-portfolio/ShayanKhanPortfolio.html#home" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md">
+          <div class="flex h-9 w-9 items-center justify-center rounded-md bg-gradient-to-br from-primary to-secondary text-on-primary shadow-md shadow-primary/20">
+            <span class="font-headline text-title-md" data-design-text-token="title-md">SK</span>
+          </div>
+          <span class="font-headline text-title-md text-on-surface whitespace-nowrap" data-design-text-token="title-md">Shayan Khan</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xs">
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#home" class="rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Home</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#about" class="rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">About</a>
+          <a href="#skills-main" aria-current="page" class="rounded-md px-3 py-2 font-body text-label-lg text-primary bg-primary-container transition-colors duration-state-change">Skills</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#experience" class="rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Experience</a>
+          <a href="../featured-projects/FeaturedProjectsShowcase.html" class="rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Projects</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#certifications" class="rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Certifications</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#education" class="rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Education</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#contact" class="rounded-md px-3 py-2 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#contact" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm rounded-md bg-gradient-to-r from-primary to-secondary px-gutter-md py-2 text-on-primary shadow-md shadow-primary/20 transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-highlight whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">work</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Hire Me</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="inline-flex lg:hidden h-10 w-10 items-center justify-center rounded-md border border-outline bg-surface-card text-on-surface transition-colors hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" hidden class="lg:hidden border-t border-outline-subtle bg-surface-secondary px-gutter-md py-gutter-md">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-xs">
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#home" class="rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Home</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#about" class="rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">About</a>
+          <a href="#skills-main" aria-current="page" class="rounded-md px-3 py-2.5 font-body text-label-lg text-primary bg-primary-container">Skills</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#experience" class="rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Experience</a>
+          <a href="../featured-projects/FeaturedProjectsShowcase.html" class="rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Projects</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#certifications" class="rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Certifications</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#education" class="rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Education</a>
+          <a href="../shayan-portfolio/ShayanKhanPortfolio.html#contact" class="rounded-md px-3 py-2.5 font-body text-label-lg text-text-secondary hover:text-on-surface hover:bg-surface-card">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="skills-main" class="flex-1">
+      <!-- 1. HEADER & TWO-COLUMN INTERACTIVE SKILLS CLOUD + PROFICIENCY BARS -->
+      <section class="relative overflow-hidden py-section">
+        <div aria-hidden="true" class="pointer-events-none absolute -top-24 left-1/3 h-80 w-80 rounded-full bg-primary/10 blur-3xl"></div>
+
+        <div class="relative mx-auto max-w-7xl px-gutter-md lg:px-gutter-lg">
+          <div class="mb-gutter-xl flex flex-wrap items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Technical Stack</span>
+              <h1 class="font-headline text-headline-lg-mobile lg:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+                Skills &amp; Expertise
+              </h1>
+              <p class="font-body text-body-lg text-text-secondary max-w-prose text-pretty" data-design-text-token="body-lg">
+                Every technology below is backed by my public GitHub repositories, package dependencies, or verified coursework—with repository counts instead of arbitrary percentages.
+              </p>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center gap-gutter-xs rounded-full border border-primary/30 bg-primary-container px-gutter-md py-1.5 font-body text-label-md text-on-primary-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span>
+                <span>16 Verified Technologies</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Two-Column Layout -->
+          <div class="grid grid-cols-1 gap-gutter-lg lg:grid-cols-12 items-stretch">
+            <!-- Left Card: Interactive Drag-to-Rotate Skill Cloud -->
+            <article class="flex flex-col justify-between gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg lg:col-span-5">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Interactive Skill Cloud</h2>
+                  <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Drag to rotate · Click any pill to filter</p>
+                </div>
+                <button id="toggle-spin-btn" type="button" class="inline-flex items-center gap-gutter-xs rounded-md border border-outline bg-surface-secondary px-3 py-1.5 font-body text-label-md text-on-surface hover:border-primary hover:text-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">3d_rotation</span>
+                  <span id="spin-label">Pause</span>
+                </button>
+              </div>
+
+              <div id="skill-cloud-stage" class="relative mx-auto flex h-96 w-full cursor-grab items-center justify-center overflow-hidden rounded-md border border-outline-subtle bg-surface-secondary select-none active:cursor-grabbing" aria-label="Interactive 3D skill cloud">
+                <div aria-hidden="true" class="pointer-events-none absolute h-52 w-52 rounded-full bg-primary/10 blur-2xl"></div>
+                <div id="skill-cloud-items" class="relative h-full w-full"></div>
+              </div>
+
+              <div id="cloud-selection-banner" class="flex items-center justify-between gap-gutter-sm rounded-md border border-outline-subtle bg-surface-secondary px-gutter-md py-2.5 font-body text-body-sm text-text-secondary">
+                <span id="cloud-selected-text">Showing all technologies across 8 repositories</span>
+                <button id="clear-cloud-filter" hidden type="button" class="font-body text-label-md text-primary hover:underline">Clear</button>
+              </div>
+            </article>
+
+            <!-- Right Card: Skills & Where They Have Been Used -->
+            <article class="flex flex-col gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg lg:col-span-7">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-outline-subtle pb-gutter-md">
+                <div>
+                  <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Skills &amp; Repository Usage</h2>
+                  <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Animated bars scaled by verified repository &amp; training usage</p>
+                </div>
+                <div class="flex flex-wrap gap-gutter-xs" id="skill-category-filters">
+                  <button type="button" data-skill-cat="all" class="skill-cat-btn rounded-full bg-primary px-3 py-1 font-body text-label-md text-on-primary">All</button>
+                  <button type="button" data-skill-cat="Frontend" class="skill-cat-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary">Frontend</button>
+                  <button type="button" data-skill-cat="Backend" class="skill-cat-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary">Backend &amp; DB</button>
+                  <button type="button" data-skill-cat="AI" class="skill-cat-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary">AI &amp; APIs</button>
+                  <button type="button" data-skill-cat="Tools" class="skill-cat-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary">Tools &amp; Security</button>
+                </div>
+              </div>
+
+              <div id="skill-bars-list" class="flex flex-col gap-gutter-md"></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. TECHNOLOGY CATEGORY BREAKDOWN -->
+      <section class="bg-surface-secondary py-section border-t border-outline-subtle">
+        <div class="mx-auto max-w-7xl px-gutter-md lg:px-gutter-lg">
+          <div class="mb-gutter-xl flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Verified Stack Matrix</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Stack by Domain</h2>
+          </div>
+
+          <div class="grid grid-cols-1 gap-gutter-lg md:grid-cols-2 lg:grid-cols-3 items-stretch">
+            <article class="flex flex-col gap-gutter-sm rounded-lg border border-outline bg-surface-card p-gutter-lg">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">code</span>
+                <h3 class="font-headline text-title-lg text-on-surface">Programming Languages</h3>
+              </div>
+              <p class="font-body text-body-sm text-text-secondary">Core languages used across university coursework and GitHub apps.</p>
+              <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                <span class="rounded-full border border-primary/30 bg-primary-container px-3 py-1 font-body text-label-md text-on-primary-container">TypeScript</span>
+                <span class="rounded-full border border-primary/30 bg-primary-container px-3 py-1 font-body text-label-md text-on-primary-container">JavaScript</span>
+                <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">HTML5</span>
+                <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">CSS3</span>
+                <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">SQL</span>
+              </div>
+            </article>
+
+            <article class="flex flex-col gap-gutter-sm rounded-lg border border-outline bg-surface-card p-gutter-lg">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">web</span>
+                <h3 class="font-headline text-title-lg text-on-surface">Frontend Development</h3>
+              </div>
+              <p class="font-body text-body-sm text-text-secondary">Component architectures and responsive styling frameworks.</p>
+              <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                <span class="rounded-full border border-primary/30 bg-primary-container px-3 py-1 font-body text-label-md text-on-primary-container">React</span>
+                <span class="rounded-full border border-primary/30 bg-primary-container px-3 py-1 font-body text-label-md text-on-primary-container">Tailwind CSS</span>
+                <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">Vite</span>
+                <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">Bootstrap</span>
+                <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">Motion</span>
+              </div>
+            </article>
+
+            <article class="flex flex-col gap-gutter-sm rounded-lg border border-outline bg-surface-card p-gutter-lg">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">dns</span>
+                <h3 class="font-headline text-title-lg text-on-surface">Backend, Databases &amp; AI</h3>
+              </div>
+              <p class="font-body text-body-sm text-text-secondary">Server-side APIs, relational data, and generative AI SDKs.</p>
+              <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                <span class="rounded-full border border-primary/30 bg-primary-container px-3 py-1 font-body text-label-md text-on-primary-container">Express.js</span>
+                <span class="rounded-full border border-primary/30 bg-primary-container px-3 py-1 font-body text-label-md text-on-primary-container">@google/genai</span>
+                <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">Node.js</span>
+                <span class="rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary">MySQL</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER (Shell Parity) -->
+    <footer class="border-t border-outline-subtle bg-surface py-gutter-xl">
+      <div class="mx-auto flex max-w-7xl flex-col gap-gutter-lg px-gutter-md lg:px-gutter-lg">
+        <div class="flex flex-col justify-between gap-gutter-lg md:flex-row md:items-center">
+          <div class="flex flex-col gap-gutter-xs max-w-md">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="flex h-8 w-8 items-center justify-center rounded-md bg-gradient-to-br from-primary to-secondary text-on-primary font-headline text-label-lg">SK</div>
+              <span class="font-headline text-title-lg text-on-surface">Shayan Khan</span>
+            </div>
+            <p class="font-body text-body-sm text-text-secondary">
+              Software Engineering student at MAJU building full-stack web applications and exploring cybersecurity.
+            </p>
+          </div>
+
+          <nav aria-label="Footer Navigation" class="flex flex-wrap gap-gutter-md font-body text-label-md text-text-secondary">
+            <a href="../shayan-portfolio/ShayanKhanPortfolio.html#home" class="hover:text-primary">Home</a>
+            <a href="../shayan-portfolio/ShayanKhanPortfolio.html#about" class="hover:text-primary">About</a>
+            <a href="#skills-main" class="hover:text-primary">Skills</a>
+            <a href="../featured-projects/FeaturedProjectsShowcase.html" class="hover:text-primary">Projects</a>
+            <a href="../shayan-portfolio/ShayanKhanPortfolio.html#education" class="hover:text-primary">Education</a>
+            <a href="../shayan-portfolio/ShayanKhanPortfolio.html#contact" class="hover:text-primary">Contact</a>
+          </nav>
+
+          <button id="back-to-top" type="button" aria-label="Back to top" class="inline-flex self-start md:self-auto items-center gap-gutter-xs rounded-md border border-outline bg-surface-card px-3 py-2 font-body text-label-md text-on-surface hover:border-primary hover:text-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_upward</span>
+            <span>Back to Top</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col items-start justify-between gap-gutter-sm border-t border-outline-subtle pt-gutter-md sm:flex-row sm:items-center font-body text-body-sm text-text-secondary">
+          <p>© <span id="copyright-year">2026</span> Shayan Khan. All rights reserved.</p>
+          <a href="mailto:shayankhan.1946a@gmail.com" class="hover:text-primary">shayankhan.1946a@gmail.com</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const yearEl = document.getElementById('copyright-year');
+      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileIcon = document.getElementById('mobile-menu-icon');
+      if (mobileBtn && mobileMenu && mobileIcon) {
+        mobileBtn.addEventListener('click', function () {
+          const isHidden = mobileMenu.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenu.removeAttribute('hidden');
+            mobileBtn.setAttribute('aria-expanded', 'true');
+            mobileIcon.textContent = 'close';
+          } else {
+            mobileMenu.setAttribute('hidden', '');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+            mobileIcon.textContent = 'menu';
+          }
+        });
+      }
+
+      const backToTop = document.getElementById('back-to-top');
+      if (backToTop) {
+        backToTop.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Interactive 3D Skill Cloud
+      const cloudSkills = [
+        'TypeScript', 'React', 'JavaScript', 'Tailwind CSS', 'HTML5', 'CSS3',
+        'Express.js', 'Node.js', 'MySQL', 'Vite', 'Bootstrap', 'Git',
+        'GitHub', 'VS Code', 'Gemini API', 'Cybersecurity'
+      ];
+      const cloudContainer = document.getElementById('skill-cloud-items');
+      const cloudStage = document.getElementById('skill-cloud-stage');
+      const toggleSpinBtn = document.getElementById('toggle-spin-btn');
+      const spinLabel = document.getElementById('spin-label');
+      const clearCloudBtn = document.getElementById('clear-cloud-filter');
+      const cloudSelectedText = document.getElementById('cloud-selected-text');
+
+      let activeSearchTerm = '';
+      let activeCat = 'all';
+
+      if (cloudContainer && cloudStage) {
+        const radius = 128;
+        let angleX = 0.004;
+        let angleY = 0.006;
+        let dragging = false;
+        let paused = prefersReduced;
+        let lastX = 0;
+        let lastY = 0;
+
+        if (paused && spinLabel) spinLabel.textContent = 'Resume';
+
+        const points = cloudSkills.map(function (label, i) {
+          const phi = Math.acos(-1 + (2 * i + 1) / cloudSkills.length);
+          const theta = Math.sqrt(cloudSkills.length * Math.PI) * phi;
+          const el = document.createElement('button');
+          el.type = 'button';
+          el.textContent = label;
+          el.className = 'absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full border border-primary/40 bg-surface-card px-3 py-1 font-body text-label-md text-on-surface whitespace-nowrap shadow-sm cursor-pointer hover:border-primary';
+          el.addEventListener('click', function (e) {
+            e.stopPropagation();
+            activeSearchTerm = label;
+            activeCat = 'all';
+            if (cloudSelectedText) cloudSelectedText.textContent = 'Filtered by: ' + label;
+            if (clearCloudBtn) clearCloudBtn.removeAttribute('hidden');
+            renderSkillBars();
+          });
+          cloudContainer.appendChild(el);
+          return {
+            x: radius * Math.cos(theta) * Math.sin(phi),
+            y: radius * Math.sin(theta) * Math.sin(phi),
+            z: radius * Math.cos(phi),
+            el: el
+          };
+        });
+
+        function renderCloud() {
+          const cosX = Math.cos(angleX);
+          const sinX = Math.sin(angleX);
+          const cosY = Math.cos(angleY);
+          const sinY = Math.sin(angleY);
+
+          points.forEach(function (p) {
+            const y1 = p.y * cosX - p.z * sinX;
+            const z1 = p.z * cosX + p.y * sinX;
+            const x1 = p.x * cosY - z1 * sinY;
+            const z2 = z1 * cosY + p.x * sinY;
+            p.x = x1;
+            p.y = y1;
+            p.z = z2;
+
+            const scale = (z2 + radius * 2) / (radius * 2.4);
+            const opacity = Math.max(0.95, Math.min(1, (z2 + radius) / (radius * 1.6)));
+            p.el.style.transform = 'translate3d(' + p.x.toFixed(1) + 'px, ' + p.y.toFixed(1) + 'px, 0) scale(' + scale.toFixed(2) + ')';
+            p.el.style.opacity = opacity.toFixed(2);
+            p.el.style.zIndex = String(Math.round(z2 + radius));
+            if (z2 > 30) {
+              p.el.classList.add('text-primary', 'border-primary/70');
+            } else {
+              p.el.classList.remove('text-primary', 'border-primary/70');
+            }
+          });
+        }
+
+        renderCloud();
+        setInterval(function () {
+          if (!dragging && !paused) renderCloud();
+        }, 32);
+
+        if (toggleSpinBtn && spinLabel) {
+          toggleSpinBtn.addEventListener('click', function () {
+            paused = !paused;
+            spinLabel.textContent = paused ? 'Resume' : 'Pause';
+          });
+        }
+
+        cloudStage.addEventListener('pointerdown', function (e) {
+          dragging = true;
+          lastX = e.clientX;
+          lastY = e.clientY;
+        });
+        window.addEventListener('pointermove', function (e) {
+          if (!dragging) return;
+          const dx = e.clientX - lastX;
+          const dy = e.clientY - lastY;
+          angleY = dx * 0.008;
+          angleX = -dy * 0.008;
+          lastX = e.clientX;
+          lastY = e.clientY;
+          renderCloud();
+        });
+        window.addEventListener('pointerup', function () {
+          if (dragging) {
+            dragging = false;
+            angleX = 0.004;
+            angleY = 0.006;
+          }
+        });
+      }
+
+      const skillUsageData = [
+        { name: 'TypeScript', category: 'Frontend', repos: 4, usedIn: ['Zaiqa-Flame-Web', 'Story_1', 'chatbot', 'pizza-web'], width: '92%' },
+        { name: 'React & Vite', category: 'Frontend', repos: 3, usedIn: ['Zaiqa-Flame-Web', 'chatbot', 'pizza-web'], width: '80%' },
+        { name: 'Tailwind CSS', category: 'Frontend', repos: 3, usedIn: ['Zaiqa-Flame-Web', 'chatbot', 'pizza-web'], width: '80%' },
+        { name: 'HTML5, CSS3 & Bootstrap', category: 'Frontend', repos: 3, usedIn: ['Portfolio', 'shayan-portfolio', 'Aptech'], width: '75%' },
+        { name: 'Express.js & Node.js', category: 'Backend', repos: 3, usedIn: ['Zaiqa-Flame-Web', 'chatbot', 'pizza-web'], width: '75%' },
+        { name: 'Google Gemini API (@google/genai)', category: 'AI', repos: 3, usedIn: ['Zaiqa-Flame-Web', 'chatbot', 'pizza-web'], width: '75%' },
+        { name: 'MySQL', category: 'Backend', repos: 1, usedIn: ['Aptech Curriculum'], width: '48%' },
+        { name: 'Git, GitHub & VS Code', category: 'Tools', repos: 8, usedIn: ['All 8 Repositories'], width: '96%' },
+        { name: 'Cybersecurity & Ethical Hacking', category: 'Tools', repos: 2, usedIn: ['Key-logger', 'NED Academy'], width: '60%' }
+      ];
+
+      const skillBarsList = document.getElementById('skill-bars-list');
+      function renderSkillBars() {
+        if (!skillBarsList) return;
+        const filtered = skillUsageData.filter(function (s) {
+          const catMatch = activeCat === 'all' || s.category === activeCat;
+          const termMatch = !activeSearchTerm || s.name.toLowerCase().includes(activeSearchTerm.toLowerCase()) || s.usedIn.join(' ').toLowerCase().includes(activeSearchTerm.toLowerCase());
+          return catMatch && termMatch;
+        });
+
+        skillBarsList.innerHTML = filtered.map(function (s) {
+          return '<div class="flex flex-col gap-gutter-xs rounded-md border border-outline-subtle bg-surface-secondary p-gutter-md">' +
+            '<div class="flex items-center justify-between gap-gutter-sm">' +
+              '<span class="font-headline text-title-md text-on-surface">' + s.name + '</span>' +
+              '<span class="font-body text-label-md text-primary tabular-nums">' + s.repos + ' ' + (s.repos === 1 ? 'source' : 'repos') + '</span>' +
+            '</div>' +
+            '<div class="h-2.5 w-full overflow-hidden rounded-full bg-surface border border-outline-subtle">' +
+              '<div class="h-full rounded-full bg-gradient-to-r from-primary to-cyan-highlight" style="width:' + s.width + '"></div>' +
+            '</div>' +
+            '<div class="flex flex-wrap items-center gap-gutter-xs pt-1">' +
+              '<span class="font-body text-body-sm text-text-secondary mr-1">Used in:</span>' +
+              s.usedIn.map(function (u) {
+                return '<span class="rounded-full border border-outline bg-surface-card px-2.5 py-0.5 font-body text-label-md text-text-secondary">' + u + '</span>';
+              }).join('') +
+            '</div>' +
+          '</div>';
+        }).join('');
+      }
+      renderSkillBars();
+
+      document.querySelectorAll('.skill-cat-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeCat = btn.getAttribute('data-skill-cat');
+          activeSearchTerm = '';
+          if (cloudSelectedText) cloudSelectedText.textContent = 'Showing ' + (activeCat === 'all' ? 'all technologies' : activeCat + ' skills');
+          if (clearCloudBtn) clearCloudBtn.setAttribute('hidden', '');
+          document.querySelectorAll('.skill-cat-btn').forEach(function (b) {
+            b.className = 'skill-cat-btn rounded-full border border-outline bg-surface-secondary px-3 py-1 font-body text-label-md text-text-secondary hover:border-primary';
+          });
+          btn.className = 'skill-cat-btn rounded-full bg-primary px-3 py-1 font-body text-label-md text-on-primary';
+          renderSkillBars();
+        });
+      });
+
+      if (clearCloudBtn) {
+        clearCloudBtn.addEventListener('click', function () {
+          activeSearchTerm = '';
+          if (cloudSelectedText) cloudSelectedText.textContent = 'Showing all technologies across 8 repositories';
+          clearCloudBtn.setAttribute('hidden', '');
+          renderSkillBars();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
